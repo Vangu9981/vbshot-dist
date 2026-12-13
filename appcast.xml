@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>vb截屏内部版</title>
+    <item>
+      <title>0.2.4.454</title>
+      <pubDate>Mon, 14 Dec 2026 07:16:13 +0800</pubDate>
+      <sparkle:version>202612140549</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.454</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>升级换成新的方式</h3>
+<ul>
+<li>有新版自动弹出来，浮在最前面，没点就一直留着。</li>
+<li>升级时，图标下面用大字写着版本号。</li>
+<li>装之前先把没存的标注、看图、文稿存好。</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.454/vbshot-internal_v0.2.4.454.dmg" sparkle:edSignature="k3r65MDJ+ibwPYoymkS0YIDYhopbnBTscLgyL8enAAPTr5pplyFNO2VL4GSyP8n84IRImTXki/ofk67tnxi+BQ==" length="11263371" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
