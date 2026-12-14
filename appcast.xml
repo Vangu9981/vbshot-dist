@@ -3,25 +3,32 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.455</title>
-      <pubDate>Mon, 14 Dec 2026 15:48:02 +0800</pubDate>
-      <sparkle:version>202612141509</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.455</sparkle:shortVersionString>
+      <title>0.2.4.456</title>
+      <pubDate>Tue, 15 Dec 2026 04:18:20 +0800</pubDate>
+      <sparkle:version>202612150408</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.456</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;快捷条更顺手&lt;/h3&gt;
+      <description>&lt;h3&gt;点了截图不会白点&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;「整个屏幕」「所选部分」挪到「截屏」旁边，三颗一组。&lt;/li&gt;
-&lt;li&gt;紫竹图的图标换成紫色竹叶，日线图的换成走势图。&lt;/li&gt;
+&lt;li&gt;鼠标停在快捷条上也照截，不再每张白等 8 秒。&lt;/li&gt;
+&lt;li&gt;盘中截到一半软件自己退掉的毛病修了。&lt;/li&gt;
+&lt;li&gt;刚点完还在准备，多点一下不会停掉，钮上写「准备」。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;升级和总表更稳&lt;/h3&gt;
+&lt;h3&gt;开盘时截图更快&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;图还没存完，不会关窗升级。&lt;/li&gt;
-&lt;li&gt;点了「稍后提醒我」，重开软件也记得，4 小时内不再弹。&lt;/li&gt;
-&lt;li&gt;底账丢了一张，总表不会跟着少行；图挪了位置，总表也跟着改。&lt;/li&gt;
-&lt;li&gt;今天的图删光了，「今日」里的入口跟着收掉。&lt;/li&gt;
+&lt;li&gt;八层画满就截，不再等价格停下来才截。&lt;/li&gt;
+&lt;li&gt;图一直在长的时候，往回找紫竹开头，翻完不再一层层白等。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;又能指定截第几页到第几页&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;快捷条上点「截全部页」，选从第几页到第几页。手动、自动都照它截。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;快捷条换暖黄底&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;底色、按钮底、边线都换成暖黄，不用灰色。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.455/vbshot-internal_v0.2.4.455.dmg" sparkle:edSignature="pVnORPi9HN2Hx7cmKStyIweC7E0kZwNqmCI2fpyPqzcITU5uXsYKy1kHT9p/XppKWGrJB0DrgiIbAxU0fp4NDg==" length="11291493" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.456/vbshot-internal_v0.2.4.456.dmg" sparkle:edSignature="mGGHgUUDMaDfhDqertEN+niopU1qsm21YPeR5PjKseT/N0LAue7xpPj/ZevlwuxYXrBGdQ7SLdk9302tqA1jCw==" length="11329624" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
