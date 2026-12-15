@@ -3,23 +3,38 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.461</title>
-      <pubDate>Tue, 15 Dec 2026 19:27:35 +0800</pubDate>
-      <sparkle:version>202612151922</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.461</sparkle:shortVersionString>
+      <title>0.2.4.462</title>
+      <pubDate>Wed, 16 Dec 2026 01:49:25 +0800</pubDate>
+      <sparkle:version>202612160144</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.462</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;多时每张再快一截&lt;/h3&gt;
+      <description>&lt;h3&gt;截图主线整条重写&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;换周期按下去 0.1 秒就先看换过去没有（原来 0.25 秒）。&lt;/li&gt;
-&lt;li&gt;画面流一页只开一次，最多每秒 60 帧，少跟 TradingView 抢着画。&lt;/li&gt;
-&lt;li&gt;M5 实测：屏多 18 张 80 秒（458 是 131 秒），Z单屏 18 张 85 秒，一般每张 3.0～3.7 秒；蓝色截屏 1.57 秒。&lt;/li&gt;
+&lt;li&gt;功能、按钮、界面布局都没变，里面的老代码删干净重写：截图、找紫竹块、标线、读时间、存图、出总表，每段只留一种做法。&lt;/li&gt;
+&lt;li&gt;M5 实测：屏多 18 张 43 秒，Z单屏 18 张 61 秒，页多 18 张 75 秒，页多MHD 7 张 31 秒，全能 18 张 65 秒；蓝色截屏 1.54 秒。&lt;/li&gt;
+&lt;li&gt;自动、倒补每一遍不再白等 8 秒（原来先跳到最新再认窗口，鼠标没处放）。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;速度表&lt;/h3&gt;
+&lt;h3&gt;保存路径锁死&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;多了「开画面」一栏；表头换过的旧表改名留着，另起一张新表。&lt;/li&gt;
+&lt;li&gt;选好的保存位置，只要那个文件夹在就存进去；不再比是哪块盘、哪台机器、什么 IP，IP 变了也照存。&lt;/li&gt;
+&lt;li&gt;盘没连上才先存本机，盘回来按原路径搬回去。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;读时间&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;读之前把鼠标停到 TradingView 边上，人正在动鼠标就不抢，下一轮再读。&lt;/li&gt;
+&lt;li&gt;读不出的那条边，把那一小段时间轴存成图，放在 ~/Library/Logs/VB截屏/读不出/，方便查原因。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;盯屏&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;盯屏和 7 颗钮用同一套存图；被「以前存过」挡下时，走完的修订照样交给手机。&lt;/li&gt;
+&lt;li&gt;盯屏单跑时 CPU 平均约 5%。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;每日总表&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;表的列、文件名、放哪个夹都没变；里面改成照本机底账收小表，删掉没人用的「交给紫竹/待收」检查，「查看」里那条「紫竹有 N 份没收走」也一起去掉。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.461/vbshot-internal_v0.2.4.461.dmg" sparkle:edSignature="JKrQECuVK/BQCZA0uMj5TPZ0kNh4vXU36BI5fz6cU2WRHxhDiG12F59Nm6NXX2f3EUYW0mclubwHEllpYcHKBw==" length="11314100" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.462/vbshot-internal_v0.2.4.462.dmg" sparkle:edSignature="VncO93DIhGLh3TSUeQgbE8cyrR2plXNMJpPnMVaxBw9UeihRXWjYDHM7/eXXZWOP+ip86/Hd1tRdORom2lkqAA==" length="11011434" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
