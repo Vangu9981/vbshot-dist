@@ -3,24 +3,26 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.459</title>
-      <pubDate>Tue, 15 Dec 2026 17:11:51 +0800</pubDate>
-      <sparkle:version>202612151705</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.459</sparkle:shortVersionString>
+      <title>0.2.4.460</title>
+      <pubDate>Tue, 15 Dec 2026 18:13:16 +0800</pubDate>
+      <sparkle:version>202612151804</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.460</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;「保存到」设好的目录不再自己消失&lt;/h3&gt;
+      <description>&lt;h3&gt;多时、翻页、蓝色截屏都更快&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;名单不再限 10 个：另存为、添加位置存进新文件夹时，不再挤掉原来的目录。只有您自己点「移除」才拿掉。&lt;/li&gt;
-&lt;li&gt;UD10 由两台电脑共享，重新连上后 UD10、UD10-1 两个名字会对调。现在认得出是同一块盘，那一行不再整行变红，图也照常存进您设的目录。&lt;/li&gt;
-&lt;li&gt;名单里的路径字放大一号。超过 20 条时，最多露 20 行，其余往下滚（屏幕小的电脑露得少一些）。&lt;/li&gt;
+&lt;li&gt;换周期以后，八层画满、画面停了就截。不再先等画稳再等加载，也不再为「左边历史还没来」等满 8 秒。&lt;/li&gt;
+&lt;li&gt;核周期和读开始、结束时间同时做。一页只借一次鼠标。后台压图让给 TradingView 先画。&lt;/li&gt;
+&lt;li&gt;崩掉的「出错了」页、空白新标签页，翻到就跳过，不再白等 3 秒。&lt;/li&gt;
+&lt;li&gt;蓝色「截屏」往 TV 文件夹存的那一份放到后台存。&lt;/li&gt;
+&lt;li&gt;M5 实测：Z单屏 18 张共 79 秒，每张 3.2～4.7 秒（458 是 5.5～7.3 秒）；蓝色截屏 1.58 秒。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;快捷条&lt;/h3&gt;
+&lt;h3&gt;看得到速度&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;截屏那排放回第一行，7 颗截图钮回到第二行，和 458 之前一样。&lt;/li&gt;
-&lt;li&gt;颜色只用一种，照 AI工具箱底栏的米色；底、按钮块、路径框同色，不再黄里套黄。&lt;/li&gt;
+&lt;li&gt;状态区（蓝色框）第二行写「这张 x.xx 秒，平均 x.xx 秒」。&lt;/li&gt;
+&lt;li&gt;「选项」里加了「打开速度表」：每张一行，换周期、等八层、截图、核周期和读时间、交存各几秒。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.459/vbshot-internal_v0.2.4.459.dmg" sparkle:edSignature="Cv6HDBRCeDs46/WJ04soQj3Uaeypu41l7h5hLXebG6ALUlkBFuG+JKTOfmkJ5B4/OAPDjVJ9WAcG5OYd9VeUCA==" length="11303818" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.460/vbshot-internal_v0.2.4.460.dmg" sparkle:edSignature="YvqN6EvbfhB0Do8TvBsGG4mHJ+vrU37eEv4d+qI7yx09r+SCaXrdglgFV8fLhCd5UBLfT99/AQYp1xZLzCUyCA==" length="11317546" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
