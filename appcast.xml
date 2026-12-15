@@ -3,28 +3,23 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.457</title>
-      <pubDate>Tue, 15 Dec 2026 08:20:10 +0800</pubDate>
-      <sparkle:version>202612150758</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.457</sparkle:shortVersionString>
+      <title>0.2.4.458</title>
+      <pubDate>Tue, 15 Dec 2026 14:36:27 +0800</pubDate>
+      <sparkle:version>202612151407</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.458</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;翻页的钮又截全部页了&lt;/h3&gt;
+      <description>&lt;h3&gt;读开始、结束时间秒出&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;456 里屏多、Z单屏、全能、线屏多、线单屏会照电脑里留着的老设置，只截头几页。现在每次打开软件、换模式，都是「全部页」，自己改了才照几页截。&lt;/li&gt;
-&lt;li&gt;「截第几页」的小窗：选中的橘底白字，数字放大，加减按住不放会接着走。&lt;/li&gt;
+&lt;li&gt;只做三步：找出紫竹，两边画线，读出开始、结束时间。每张读时间 1 秒左右，原来要 7～30 秒。&lt;/li&gt;
+&lt;li&gt;点蓝色「截屏」不再一直显示「正在读开始、结束时间」，不再因为动了鼠标就干等、时间全空。&lt;/li&gt;
+&lt;li&gt;拿掉 457 的「先存图、后补开头」：每张一次存好。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;页多、页多MHD 先存图&lt;/h3&gt;
+&lt;h3&gt;线图翻到就截&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;每个时间的图先截好存好，图外的开始时间等这页截完再回头补。中途点停，图和读到的时间都在。&lt;/li&gt;
-&lt;li&gt;贴着图左边的块，读时间不再每条白等 1 秒。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;截不下来的两处修了&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;屏幕右上角露着系统通知时，不再当成整屏被挡、每张白等 8 秒。&lt;/li&gt;
-&lt;li&gt;TradingView 那页自己崩掉时，截屏不再跟着退出。&lt;/li&gt;
+&lt;li&gt;TradingView 崩掉的「出错了」页马上跳过，不再白等 3 秒。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.457/vbshot-internal_v0.2.4.457.dmg" sparkle:edSignature="p/KxV2djBRox1oV641JYkdOJ45GdxpFl5nDrnOob4XF2l4UarJCxYORyKfuCuB/GYFvwfwM7xHC4hsKlqky6CA==" length="11371254" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.458/vbshot-internal_v0.2.4.458.dmg" sparkle:edSignature="5hvaL8KigLRKVBf8+Z641yt5YMCfocKS/HZdQ0dG+sEi9gPBBAqT36D2xva5eFouUnB0I6crRsrO8yGd/XdqBA==" length="11295945" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
