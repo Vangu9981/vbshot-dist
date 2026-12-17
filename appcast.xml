@@ -3,22 +3,22 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.476</title>
-      <pubDate>Thu, 17 Dec 2026 15:39:37 +0800</pubDate>
-      <sparkle:version>202612171519</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.476</sparkle:shortVersionString>
+      <title>0.2.4.477</title>
+      <pubDate>Thu, 17 Dec 2026 16:52:28 +0800</pubDate>
+      <sparkle:version>202612171637</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.477</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;日线图顶上盖截图时间&lt;/h3&gt;
+      <description>&lt;h3&gt;标注里打字框能拉宽拉窄&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;每张日线图（1D）存下来时，顶上正中盖一块白底蓝字粗体的「年-月-日 时:分」，是截这张图那一刻的本机时间，和单张截图右下角的时间戳同一套样子。&lt;/li&gt;
+&lt;li&gt;文字工具打字时，框外那圈虚线的左边、右边按住左右拖，框就拉长或缩短，字跟着重新换行。拉过的宽会记住，双击这段字再改还是这个宽。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;日线图顶上正中盖截图日期时分。&lt;/li&gt;
 &lt;li&gt;截图时您动了 TradingView（换周期、切页签）都认得出：这张不存，不按回。&lt;/li&gt;
-&lt;li&gt;左边历史画全再截，不漏紫块；TradingView 卡住直接说；不存空图；没紫块的不存（日线照存）。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.476/vbshot-internal_v0.2.4.476.dmg" sparkle:edSignature="L7HZLjHESMGAahTBRpbjA4wDMlakBxB71ZXp4jX1QrCb36jbh8W/3WZ+ZEvKAI+Cmztbn57+sr8JVfhV2V+HAA==" length="11039239" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.477/vbshot-internal_v0.2.4.477.dmg" sparkle:edSignature="ZraLj7IDrpTNFVnnNxrcy8+Q0T2qiUO5m+91h3PXc8t3mzSC4b2K+j7KCZBEv8uKinM4J7R91BfsFkQt8jzdAg==" length="11053930" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
