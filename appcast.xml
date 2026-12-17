@@ -3,22 +3,22 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.477</title>
-      <pubDate>Thu, 17 Dec 2026 16:52:28 +0800</pubDate>
-      <sparkle:version>202612171637</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.477</sparkle:shortVersionString>
+      <title>0.2.4.478</title>
+      <pubDate>Thu, 17 Dec 2026 18:14:39 +0800</pubDate>
+      <sparkle:version>202612171807</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.478</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;标注里打字框能拉宽拉窄&lt;/h3&gt;
+      <description>&lt;h3&gt;TV 截图存图快了几倍&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;文字工具打字时，框外那圈虚线的左边、右边按住左右拖，框就拉长或缩短，字跟着重新换行。拉过的宽会记住，双击这段字再改还是这个宽。&lt;/li&gt;
+&lt;li&gt;存图改成苹果芯片自带硬件压的 HEIC：一张大图从 1～5 秒降到 0.1 秒左右，截图不再排队等存图。软件里、访达里照样能打开、放大缩小。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;标注里打字框的虚线左右按住能拉宽拉窄。&lt;/li&gt;
 &lt;li&gt;日线图顶上正中盖截图日期时分。&lt;/li&gt;
-&lt;li&gt;截图时您动了 TradingView（换周期、切页签）都认得出：这张不存，不按回。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.477/vbshot-internal_v0.2.4.477.dmg" sparkle:edSignature="ZraLj7IDrpTNFVnnNxrcy8+Q0T2qiUO5m+91h3PXc8t3mzSC4b2K+j7KCZBEv8uKinM4J7R91BfsFkQt8jzdAg==" length="11053930" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.478/vbshot-internal_v0.2.4.478.dmg" sparkle:edSignature="HaNlNj2Ku6OYvQqJ/DLWpQ8iExLFHoFzvfLVCOcirbAGce37nnAl366vyMQhmUdawS9X0h3L0wQDTUm1FiEDDQ==" length="11062517" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
