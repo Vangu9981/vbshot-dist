@@ -3,23 +3,22 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.475</title>
-      <pubDate>Thu, 17 Dec 2026 13:26:56 +0800</pubDate>
-      <sparkle:version>202612170914</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.475</sparkle:shortVersionString>
+      <title>0.2.4.476</title>
+      <pubDate>Thu, 17 Dec 2026 15:39:37 +0800</pubDate>
+      <sparkle:version>202612171519</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.476</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;截图时动了 TradingView，都认得出&lt;/h3&gt;
+      <description>&lt;h3&gt;日线图顶上盖截图时间&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;软件正在换周期的那一下，您在 TradingView 上按了别的周期，原来会当成「没换过去」接着截完、最后又按回原来的周期；现在认得出是人动的：这张不存、这一遍停下，不按回，您换的留着。&lt;/li&gt;
-&lt;li&gt;条上写「截的时候人动过 TradingView」。&lt;/li&gt;
+&lt;li&gt;每张日线图（1D）存下来时，顶上正中盖一块白底蓝字粗体的「年-月-日 时:分」，是截这张图那一刻的本机时间，和单张截图右下角的时间戳同一套样子。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;截图那一刻、存之前各核一次页和周期，对不上不存不写表；人动过就整遍停下、不切回。&lt;/li&gt;
-&lt;li&gt;4 小时、日线等左边历史画全再截，不漏紫块；TradingView 卡住直接说；不存空图；没紫块的不存（日线照存）。&lt;/li&gt;
+&lt;li&gt;截图时您动了 TradingView（换周期、切页签）都认得出：这张不存，不按回。&lt;/li&gt;
+&lt;li&gt;左边历史画全再截，不漏紫块；TradingView 卡住直接说；不存空图；没紫块的不存（日线照存）。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.475/vbshot-internal_v0.2.4.475.dmg" sparkle:edSignature="22l0XzisW+cCVMfkN0bYaITJg9miivKa3QrpDrRAEpvYF8NRIkLAIGBK8TepuXQrEJib3O1i3ogXcIzemjpYCw==" length="11032440" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.476/vbshot-internal_v0.2.4.476.dmg" sparkle:edSignature="L7HZLjHESMGAahTBRpbjA4wDMlakBxB71ZXp4jX1QrCb36jbh8W/3WZ+ZEvKAI+Cmztbn57+sr8JVfhV2V+HAA==" length="11039239" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
