@@ -3,30 +3,23 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.464</title>
-      <pubDate>Wed, 16 Dec 2026 09:55:44 +0800</pubDate>
-      <sparkle:version>202612160747</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.464</sparkle:shortVersionString>
+      <title>0.2.4.475</title>
+      <pubDate>Thu, 17 Dec 2026 13:26:56 +0800</pubDate>
+      <sparkle:version>202612170914</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.475</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;读时间&lt;/h3&gt;
+      <description>&lt;h3&gt;截图时动了 TradingView，都认得出&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;开始、结束时间都读得出：读的时候把鼠标借到 TradingView 图上，读完放回原处。M5 实测页多 18 张、页多MHD 7 张，没有一条边读不出，每张读时间 0.5～1 秒（原来 4 秒多）。&lt;/li&gt;
-&lt;li&gt;日线图上的时间一律标 18:00。&lt;/li&gt;
-&lt;li&gt;图上开始时间蓝底白字，结束时间黑底白字，左右一眼分得开。&lt;/li&gt;
+&lt;li&gt;软件正在换周期的那一下，您在 TradingView 上按了别的周期，原来会当成「没换过去」接着截完、最后又按回原来的周期；现在认得出是人动的：这张不存、这一遍停下，不按回，您换的留着。&lt;/li&gt;
+&lt;li&gt;条上写「截的时候人动过 TradingView」。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;MHD 勾选&lt;/h3&gt;
+&lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;快捷条上多了一个「MHD」勾：勾上，屏多、页多、全能都只截 30 分到日线 7 张；不勾从 1 分起截 18 张。&lt;/li&gt;
-&lt;li&gt;原来单独的「页多MHD」钮拿掉，用这个勾代替。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;快一点&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;辅助功能开过一次就留着，不再每遍干等 3 秒；叫 TradingView 到前面不再死等 1 秒。&lt;/li&gt;
-&lt;li&gt;蓝色截屏最多等 1 秒（原来 4 秒）。&lt;/li&gt;
-&lt;li&gt;TradingView 那一页开久了会变慢（M5 开 11 小时，换周期要 4～6 秒），在 TradingView 里按 Cmd+R 重新载入就回到 1 秒左右。&lt;/li&gt;
+&lt;li&gt;截图那一刻、存之前各核一次页和周期，对不上不存不写表；人动过就整遍停下、不切回。&lt;/li&gt;
+&lt;li&gt;4 小时、日线等左边历史画全再截，不漏紫块；TradingView 卡住直接说；不存空图；没紫块的不存（日线照存）。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.464/vbshot-internal_v0.2.4.464.dmg" sparkle:edSignature="/gUbVHLjBYpwd1G68V9HR7v0oJEL06Uc9P5qV2Kl7fAgyGI8EVDDZL0FeNPh2ctwAoibb5OOVcDYhFJz+Wh0DA==" length="10993591" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.475/vbshot-internal_v0.2.4.475.dmg" sparkle:edSignature="22l0XzisW+cCVMfkN0bYaITJg9miivKa3QrpDrRAEpvYF8NRIkLAIGBK8TepuXQrEJib3O1i3ogXcIzemjpYCw==" length="11032440" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
