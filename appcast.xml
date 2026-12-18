@@ -3,32 +3,29 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.480</title>
-      <pubDate>Fri, 18 Dec 2026 08:39:00 +0800</pubDate>
-      <sparkle:version>202612180833</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.480</sparkle:shortVersionString>
+      <title>0.2.4.481</title>
+      <pubDate>Fri, 18 Dec 2026 12:13:52 +0800</pubDate>
+      <sparkle:version>202612181158</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.481</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;每一步花多少毫秒，一张表看清&lt;/h3&gt;
+      <description>&lt;h3&gt;每块的两根线和线上的时间，截图时直接显示在 TradingView 上&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;速度表拆到每一小步（按钮、等 K 线画出、认块、读边、画标、存图……），单位毫秒。旁边自动出一张汇总，哪一步最费时排在最上面。「选项」里「打开速度表」先打开汇总。&lt;/li&gt;
+&lt;li&gt;一个周期认完紫块、读完时间，每块的开始线、结束线和线上的时间马上画在 TradingView 屏幕上，和存下来的图一模一样；换下一个周期时收掉。&lt;/li&gt;
+&lt;li&gt;这层线不挡鼠标，也不会被截进图里；只压在 TradingView 那扇窗上，不盖别的软件。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;读紫块开始、结束时间更快&lt;/h3&gt;
+&lt;h3&gt;速度&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;八层十字线同步：挪一下，别的层正好落在同一根 K 线上的边一起读，不再一条条挪。K 线挤得很密时只认正对的那根，不会读成隔壁那根。&lt;/li&gt;
-&lt;li&gt;TradingView 图上有紫块开始、结束的时间标签（VBCM 里加上写时间的几行代码以后才有）时，直接认这些标签；离两条边一样近、说不准是谁的，不认，照旧挪十字线读。&lt;/li&gt;
-&lt;li&gt;一张图的时间全从标签读到时，画标、存图放到后台，马上去换下一个周期。&lt;/li&gt;
-&lt;li&gt;认块少占内存。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;修好&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;换周期以后认出的块和上一个周期一模一样（图还没换过来），等一下重抄，不再把上一个周期的图存成这个周期。&lt;/li&gt;
+&lt;li&gt;没紫块的周期不存图，少问 TradingView 两次「现在是哪页、哪个周期」；有紫块的少问一次。交存之前照旧核一次，人动过 TradingView 照样认得出。&lt;/li&gt;
+&lt;li&gt;速度表每个周期都写一行（没紫块不存的也写，周期后面注明为什么没存）。条上改成「这个周期几秒，平均几秒」，不再把没存的周期算进下一张。&lt;/li&gt;
+&lt;li&gt;汇总多一行「摊到每张存下的图」。每个周期每一步的毫秒也写进跟踪日志。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;升级后整屏卡住已修；TV 存图改成 HEIC，一张 0.1 秒左右。&lt;/li&gt;
+&lt;li&gt;速度表拆到每一小步、单位毫秒；换周期以后图没换过来会重抄。&lt;/li&gt;
+&lt;li&gt;升级后整屏卡住已修；TV 存图改成 HEIC。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.480/vbshot-internal_v0.2.4.480.dmg" sparkle:edSignature="C1nbpTPhfFKGGz8HHhThnlGEqUbRv83wFHg9YxzmCIq/AHRNsfKhuq3W7rODNm5UwkGAWnFOHTOpxokTbNmHBA==" length="11184871" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.481/vbshot-internal_v0.2.4.481.dmg" sparkle:edSignature="wjxBeU/yaHHbr4Qee7w10Ablot6UBKNE6qojNMEc/9DuPmApXZpOS54q5rds07kHfLSt8WECVB151wrjy0C5AQ==" length="11193512" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
