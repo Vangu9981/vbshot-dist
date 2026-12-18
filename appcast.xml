@@ -3,22 +3,32 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.479</title>
-      <pubDate>Thu, 17 Dec 2026 21:25:09 +0800</pubDate>
-      <sparkle:version>202612172119</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.479</sparkle:shortVersionString>
+      <title>0.2.4.480</title>
+      <pubDate>Fri, 18 Dec 2026 08:39:00 +0800</pubDate>
+      <sparkle:version>202612180833</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.480</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;修好升级后整屏卡住&lt;/h3&gt;
+      <description>&lt;h3&gt;每一步花多少毫秒，一张表看清&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;升级后新版一打开，如果升级组件弹出等人点的框，原来会被本软件的窗口压在下面看不见，整个屏幕像冻住、点哪里都响。现在这类框一律放到最上面；升级组件开不起来也不再弹框，只记日志，下次再试。&lt;/li&gt;
+&lt;li&gt;速度表拆到每一小步（按钮、等 K 线画出、认块、读边、画标、存图……），单位毫秒。旁边自动出一张汇总，哪一步最费时排在最上面。「选项」里「打开速度表」先打开汇总。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;读紫块开始、结束时间更快&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;八层十字线同步：挪一下，别的层正好落在同一根 K 线上的边一起读，不再一条条挪。K 线挤得很密时只认正对的那根，不会读成隔壁那根。&lt;/li&gt;
+&lt;li&gt;TradingView 图上有紫块开始、结束的时间标签（VBCM 里加上写时间的几行代码以后才有）时，直接认这些标签；离两条边一样近、说不准是谁的，不认，照旧挪十字线读。&lt;/li&gt;
+&lt;li&gt;一张图的时间全从标签读到时，画标、存图放到后台，马上去换下一个周期。&lt;/li&gt;
+&lt;li&gt;认块少占内存。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;修好&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;换周期以后认出的块和上一个周期一模一样（图还没换过来），等一下重抄，不再把上一个周期的图存成这个周期。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;TV 存图改成 HEIC，一张 0.1 秒左右。&lt;/li&gt;
-&lt;li&gt;标注里打字框的虚线左右按住能拉宽拉窄。&lt;/li&gt;
+&lt;li&gt;升级后整屏卡住已修；TV 存图改成 HEIC，一张 0.1 秒左右。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.479/vbshot-internal_v0.2.4.479.dmg" sparkle:edSignature="YH4wh+v0Ld4Y8I62s6uFYEIDZBZog3gCGMi0L5K+XSTUh0C1/pI8HrX1ATqOaiKBYGEMwLSRh3LNLV+7z1m0BQ==" length="11067140" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.480/vbshot-internal_v0.2.4.480.dmg" sparkle:edSignature="C1nbpTPhfFKGGz8HHhThnlGEqUbRv83wFHg9YxzmCIq/AHRNsfKhuq3W7rODNm5UwkGAWnFOHTOpxokTbNmHBA==" length="11184871" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
