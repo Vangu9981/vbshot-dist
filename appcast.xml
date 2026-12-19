@@ -3,29 +3,24 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.481</title>
-      <pubDate>Fri, 18 Dec 2026 12:13:52 +0800</pubDate>
-      <sparkle:version>202612181158</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.481</sparkle:shortVersionString>
+      <title>0.2.4.482</title>
+      <pubDate>Sun, 20 Dec 2026 04:48:38 +0800</pubDate>
+      <sparkle:version>202612200442</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.482</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;每块的两根线和线上的时间，截图时直接显示在 TradingView 上&lt;/h3&gt;
+      <description>&lt;h3&gt;提速：认紫块、核现场同时做&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;一个周期认完紫块、读完时间，每块的开始线、结束线和线上的时间马上画在 TradingView 屏幕上，和存下来的图一模一样；换下一个周期时收掉。&lt;/li&gt;
-&lt;li&gt;这层线不挡鼠标，也不会被截进图里；只压在 TradingView 那扇窗上，不盖别的软件。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;速度&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;没紫块的周期不存图，少问 TradingView 两次「现在是哪页、哪个周期」；有紫块的少问一次。交存之前照旧核一次，人动过 TradingView 照样认得出。&lt;/li&gt;
-&lt;li&gt;速度表每个周期都写一行（没紫块不存的也写，周期后面注明为什么没存）。条上改成「这个周期几秒，平均几秒」，不再把没存的周期算进下一张。&lt;/li&gt;
-&lt;li&gt;汇总多一行「摊到每张存下的图」。每个周期每一步的毫秒也写进跟踪日志。&lt;/li&gt;
+&lt;li&gt;认紫块时八层同时处理、整张图分条同时转换：同样的图结果一字不差，认块从 0.39 秒降到 0.14 秒。&lt;/li&gt;
+&lt;li&gt;一个周期只问一次 TradingView 八层画图区；核现场和认块、读时间同时做，不再一样等完再做下一样。&lt;/li&gt;
+&lt;li&gt;按回原周期直接用上回核现场读到的，不再多问一次；证据图在后台写，不挡截图。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;速度表拆到每一小步、单位毫秒；换周期以后图没换过来会重抄。&lt;/li&gt;
-&lt;li&gt;升级后整屏卡住已修；TV 存图改成 HEIC。&lt;/li&gt;
+&lt;li&gt;每块的两根线和线上的时间，截图时直接显示在 TradingView 上。&lt;/li&gt;
+&lt;li&gt;速度表每个周期一行，单位毫秒。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.481/vbshot-internal_v0.2.4.481.dmg" sparkle:edSignature="wjxBeU/yaHHbr4Qee7w10Ablot6UBKNE6qojNMEc/9DuPmApXZpOS54q5rds07kHfLSt8WECVB151wrjy0C5AQ==" length="11193512" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.482/vbshot-internal_v0.2.4.482.dmg" sparkle:edSignature="5QoRaxOG1xN7A8TB2YwFOIQEdcbJrC0tMG65F1CkFXbD/iPPysOd3HeJGs75rzMEq3hS5UUfiUdeCUnxcZG1BA==" length="11218624" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
