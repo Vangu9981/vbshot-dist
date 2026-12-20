@@ -3,24 +3,23 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.483</title>
-      <pubDate>Sun, 20 Dec 2026 15:23:50 +0800</pubDate>
-      <sparkle:version>202612201516</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.483</sparkle:shortVersionString>
+      <title>0.2.4.484</title>
+      <pubDate>Sun, 20 Dec 2026 16:59:16 +0800</pubDate>
+      <sparkle:version>202612201653</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.484</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;标注：打好的字能拉宽、收窄，能带底&lt;/h3&gt;
+      <description>&lt;h3&gt;读 TradingView 上 CMBV 写好的时间&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;截图上打完的字，点选后虚框左右两边有拉手，往外拉变宽、往里拉变窄，字跟着重新换行。&lt;/li&gt;
-&lt;li&gt;工具条新加「带底」开关：字下面垫一块底，字是深色就垫白底，字是浅色就垫黑底，字和图同色也看得清；带底的字一样能拉宽、收窄。&lt;/li&gt;
-&lt;li&gt;选中的字可以用方向键挪（按住 ⇧ 一次挪 10 点），⌘C、⌘V 复制一份。&lt;/li&gt;
+&lt;li&gt;图上有 CMBV 的时间标签时，软件直接读标签上的开始、结束时间写进 CSV，不再自己找紫块、挪十字线读时间、在图上另画线；存的图就是 TradingView 上原样的图。&lt;/li&gt;
+&lt;li&gt;每截完一页，结果里写明这页八层哪几层看到了 CMBV 的时间标签；一层都没看到的，多半 TradingView 上还是旧 CM，这页照老办法读（慢）。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;之前几包的内容&lt;/h3&gt;
+&lt;h3&gt;标注：底字&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;认紫块时八层同时处理，认块从 0.39 秒降到 0.14 秒。&lt;/li&gt;
-&lt;li&gt;每块的两根线和线上的时间，截图时直接显示在 TradingView 上。&lt;/li&gt;
+&lt;li&gt;工具条文字工具旁边新加「底字」钮：选的颜色当底，深色底写白字、浅色底写黑字，外面一圈细灰边，放在什么图上都看得清。&lt;/li&gt;
+&lt;li&gt;没在打字时点「底字」直接开始打；选中图上的字再点，单独换那一段。底字一样能左右拉宽、收窄。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.483/vbshot-internal_v0.2.4.483.dmg" sparkle:edSignature="qvrv72DzHnlNimzxNBcZQCEZSE8gq+BkrjC1UCBWpvAmEG4O+oh1sAfcoI+ZQ5FTSrQLCHrEbToPehMunCtiCA==" length="11247368" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.484/vbshot-internal_v0.2.4.484.dmg" sparkle:edSignature="v0dUavlVe8yxArC1UvuatQOxec6r40QejhhfOFHdSjex3CsK/n7ko7H00eXKJW2JULTR/zww872VBCvM8994Ag==" length="11279386" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
