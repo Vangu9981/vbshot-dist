@@ -3,24 +3,24 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.482</title>
-      <pubDate>Sun, 20 Dec 2026 04:48:38 +0800</pubDate>
-      <sparkle:version>202612200442</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.482</sparkle:shortVersionString>
+      <title>0.2.4.483</title>
+      <pubDate>Sun, 20 Dec 2026 15:23:50 +0800</pubDate>
+      <sparkle:version>202612201516</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.483</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;提速：认紫块、核现场同时做&lt;/h3&gt;
+      <description>&lt;h3&gt;标注：打好的字能拉宽、收窄，能带底&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;认紫块时八层同时处理、整张图分条同时转换：同样的图结果一字不差，认块从 0.39 秒降到 0.14 秒。&lt;/li&gt;
-&lt;li&gt;一个周期只问一次 TradingView 八层画图区；核现场和认块、读时间同时做，不再一样等完再做下一样。&lt;/li&gt;
-&lt;li&gt;按回原周期直接用上回核现场读到的，不再多问一次；证据图在后台写，不挡截图。&lt;/li&gt;
+&lt;li&gt;截图上打完的字，点选后虚框左右两边有拉手，往外拉变宽、往里拉变窄，字跟着重新换行。&lt;/li&gt;
+&lt;li&gt;工具条新加「带底」开关：字下面垫一块底，字是深色就垫白底，字是浅色就垫黑底，字和图同色也看得清；带底的字一样能拉宽、收窄。&lt;/li&gt;
+&lt;li&gt;选中的字可以用方向键挪（按住 ⇧ 一次挪 10 点），⌘C、⌘V 复制一份。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;之前几包的内容&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;认紫块时八层同时处理，认块从 0.39 秒降到 0.14 秒。&lt;/li&gt;
 &lt;li&gt;每块的两根线和线上的时间，截图时直接显示在 TradingView 上。&lt;/li&gt;
-&lt;li&gt;速度表每个周期一行，单位毫秒。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.482/vbshot-internal_v0.2.4.482.dmg" sparkle:edSignature="5QoRaxOG1xN7A8TB2YwFOIQEdcbJrC0tMG65F1CkFXbD/iPPysOd3HeJGs75rzMEq3hS5UUfiUdeCUnxcZG1BA==" length="11218624" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.483/vbshot-internal_v0.2.4.483.dmg" sparkle:edSignature="qvrv72DzHnlNimzxNBcZQCEZSE8gq+BkrjC1UCBWpvAmEG4O+oh1sAfcoI+ZQ5FTSrQLCHrEbToPehMunCtiCA==" length="11247368" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
