@@ -3,23 +3,20 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.484</title>
-      <pubDate>Sun, 20 Dec 2026 16:59:16 +0800</pubDate>
-      <sparkle:version>202612201653</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.484</sparkle:shortVersionString>
+      <title>0.2.4.485</title>
+      <pubDate>Sun, 20 Dec 2026 19:34:18 +0800</pubDate>
+      <sparkle:version>202612201918</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.485</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;读 TradingView 上 CMBV 写好的时间&lt;/h3&gt;
+      <description>&lt;h3&gt;CMBV 自动检查、自动替换&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;图上有 CMBV 的时间标签时，软件直接读标签上的开始、结束时间写进 CSV，不再自己找紫块、挪十字线读时间、在图上另画线；存的图就是 TradingView 上原样的图。&lt;/li&gt;
-&lt;li&gt;每截完一页，结果里写明这页八层哪几层看到了 CMBV 的时间标签；一层都没看到的，多半 TradingView 上还是旧 CM，这页照老办法读（慢）。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;标注：底字&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;工具条文字工具旁边新加「底字」钮：选的颜色当底，深色底写白字、浅色底写黑字，外面一圈细灰边，放在什么图上都看得清。&lt;/li&gt;
-&lt;li&gt;没在打字时点「底字」直接开始打；选中图上的字再点，单独换那一段。底字一样能左右拉宽、收窄。&lt;/li&gt;
+&lt;li&gt;右下角蓝框多一行：绿点「CMBV 对」、红点「CMBV 不对：哪页还是旧 CM」；鼠标停在这一行上，能看到每页每层的结果。每页截完也会跟着更新。&lt;/li&gt;
+&lt;li&gt;旁边一颗「自动检查」：翻遍所有屏、所有八宫图页，一张不存。哪页有紫块、却一个 CMBV 时间标签都没有，翻完以后正常退出 TradingView 再打开：每个窗口、每个页签打开时都从服务器读回已经加好 CMBV 的布局，然后再查一遍。&lt;/li&gt;
+&lt;li&gt;装好这一版第一次打开时，TradingView 开着就自己先跑一遍「自动检查」，不用点。&lt;/li&gt;
+&lt;li&gt;重开以后还是没有，说明 TradingView 上这个布局本身还没加 CMBV，结果里会写明是哪一页。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.484/vbshot-internal_v0.2.4.484.dmg" sparkle:edSignature="v0dUavlVe8yxArC1UvuatQOxec6r40QejhhfOFHdSjex3CsK/n7ko7H00eXKJW2JULTR/zww872VBCvM8994Ag==" length="11279386" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.485/vbshot-internal_v0.2.4.485.dmg" sparkle:edSignature="onHDD7Ltb/cIUMXB1OWSp75Pj8KiE9vL1Z8ZusO3P3TU/YCbUlLN67HtYxLWsczWqSojmIL1FM5/urTcz2AVDw==" length="11356232" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
