@@ -3,22 +3,19 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.487</title>
-      <pubDate>Sun, 20 Dec 2026 22:34:41 +0800</pubDate>
-      <sparkle:version>202612202224</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.487</sparkle:shortVersionString>
+      <title>0.2.4.488</title>
+      <pubDate>Mon, 21 Dec 2026 09:13:29 +0800</pubDate>
+      <sparkle:version>202612210908</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.488</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;CMBV 检查改成逐层判&lt;/h3&gt;
+      <description>&lt;h3&gt;时间标签只留 CMBV 那一套&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;原来一页里只要有一层认到 CMBV 标签，这一页就算对。现在改成每一层都看：哪一层有整块紫块落在画面里、这一层却一个 CMBV 时间标签都没有，这一页就判「不对」，蓝框写「SOXL 那页第 3、4、5 层紫块没标」这样的话。&lt;/li&gt;
-&lt;li&gt;细细一根的紫块也算进来。原来紫色占不到 2% 的那种，会被漏掉。&lt;/li&gt;
-&lt;li&gt;紫块长过整个画面、头尾都在画面外的层，不算错。&lt;/li&gt;
-&lt;li&gt;只有整页一个 CMBV 标签都没有（还是旧布局）才自己退出 TradingView 再打开；只是有几层漏标的，蓝框写「不对」，不动 TradingView（布局已有 CMBV，重开也没用）。&lt;/li&gt;
-&lt;li&gt;单格页也查了。原来只查八宫图页，单格页一律跳过。&lt;/li&gt;
-&lt;li&gt;装好这一版第一次打开时，TradingView 开着就自己跑一遍「自动检查」。&lt;/li&gt;
+&lt;li&gt;点蓝色「截屏」截 TradingView 的时候，软件不再自己画线、写时间。原来会在 CMBV 的标签旁边再画一套浅蓝开始、黑色结束的标签，还写「读不准」「在屏外」，一张图上就有两套标签、四种颜色。现在只留 CMBV 画在图上的那一套。&lt;/li&gt;
+&lt;li&gt;翻屏截图、补历史、盯屏存的图也一样，都只留 CMBV 的标签。时间照样记进 CSV。&lt;/li&gt;
+&lt;li&gt;CMBV 第 27 版的开始标签改成了天蓝色，软件认得出来。还没换到 27 版的布局是深蓝色，也照样认。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.487/vbshot-internal_v0.2.4.487.dmg" sparkle:edSignature="0ifljj0xAs58xNqw8ZhydbWPd4pHwwkTd070xEpt9lFYekOiDePVm4f9mJzQhOZHqViULBa3WLcjUiRhKVQiCw==" length="11357325" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.488/vbshot-internal_v0.2.4.488.dmg" sparkle:edSignature="IZPesVqtdX/5HlHGa6alYO/2etNK2WIsXni05CH7j1jY1Gw7YkI8IVyTNo1nk35ympB5GplFweePdXE7XAnoCg==" length="11352043" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
