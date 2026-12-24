@@ -3,20 +3,19 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.492</title>
-      <pubDate>Thu, 24 Dec 2026 23:08:09 +0800</pubDate>
-      <sparkle:version>202612242154</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.492</sparkle:shortVersionString>
+      <title>0.2.4.494</title>
+      <pubDate>Fri, 25 Dec 2026 02:02:08 +0800</pubDate>
+      <sparkle:version>202612250152</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.494</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;移动硬盘没插，图和 CSV 照样给紫竹&lt;/h3&gt;
+      <description>&lt;h3&gt;紫竹换了收图目录，截屏自动跟着换&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;「TV 存到」选的盘没插时，图和每日总表自动先存「下载/USTV投图夹」，紫竹照常收；没有这个夹的电脑先存「文稿/TV截图」。&lt;/li&gt;
-&lt;li&gt;盘插回来，图自动搬回原来的文件夹：先拷、比过一字不差才去掉本机那份；盘上的总表自动补齐。&lt;/li&gt;
-&lt;li&gt;盘没插的时候打开软件，近 10 天的总表也会补进先存的那个夹。&lt;/li&gt;
-&lt;li&gt;开始时间标签让买卖钮盖住一半的，照同一块的结束时间补出来，进 CSV。&lt;/li&gt;
+&lt;li&gt;你在紫竹里换掉收图的文件夹，截屏的「TV 存到」跟着改，并弹条说一声；原来的图留在原处。&lt;/li&gt;
+&lt;li&gt;你自己选了紫竹不收的文件夹，不改你的，只提醒一次。&lt;/li&gt;
+&lt;li&gt;没有时间标签的老图：上下两格不是同一只产品的，不再互相借时间；借来的时间和前后块对不上的，不进 CSV。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.492/vbshot-internal_v0.2.4.492.dmg" sparkle:edSignature="l7IHUblsGdpaPlbeWiD56VM+GDo3X7vdJ8rkUT2sPA1k7ok9xeLgMp9Zj2OF6Kfjib2AqVBODaT2lngcylb9Bw==" length="11392654" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.494/vbshot-internal_v0.2.4.494.dmg" sparkle:edSignature="D5moviEVDQ2fRVrbGdh6sBnM0d2iOHYT0mjcyBmlLLtWhPo5sfMKAxIMpRELGs2ruN6cY6fEqkSD41IhR45+Ag==" length="11420179" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
