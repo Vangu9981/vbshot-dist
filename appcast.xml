@@ -3,30 +3,20 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.490</title>
-      <pubDate>Thu, 24 Dec 2026 11:12:08 +0800</pubDate>
-      <sparkle:version>202612241046</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.490</sparkle:shortVersionString>
+      <title>0.2.4.492</title>
+      <pubDate>Thu, 24 Dec 2026 23:08:09 +0800</pubDate>
+      <sparkle:version>202612242154</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.492</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;CSV 不再空、老 CM 弹框问您换不换、紫块只认 CM&lt;/h3&gt;
+      <description>&lt;h3&gt;移动硬盘没插，图和 CSV 照样给紫竹&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;CSV：繁体 TradingView 上的产品名和周期认对了，表不再是空的；图被紫竹收走以后，表里的数据照样留着。&lt;/li&gt;
-&lt;li&gt;CSV：换存图目录、打开软件时，自动把最近 10 天的表在现在的目录里补齐；同一块只记一行。&lt;/li&gt;
-&lt;li&gt;截图时看到还是老的 CM（有紫块、没有时间标签），弹出提示：「同意自动替换」或「暂时忽略」。&lt;/li&gt;
-&lt;li&gt;右下角「自动检查」改名「换新CM」：点一下，所有屏、所有页一次换成带时间标签的新 CM，大约一分钟；完整窗口最下面那排也有这颗。&lt;/li&gt;
-&lt;li&gt;CM 标了的就是紫块，没标的就不是，软件不再自己另外挑。&lt;/li&gt;
-&lt;li&gt;有些看得清清楚楚的时间标签原来没认到，现在认得到。&lt;/li&gt;
-&lt;li&gt;右下角蓝框的「CMBV 对／不对」改准：没有紫块的页不再说成「旧 CM」；同一个产品开了两页，分开记，后一页不再盖掉前一页。&lt;/li&gt;
-&lt;li&gt;TradingView 正在重开的时候点截图，会先排队，等开好、查完再截，不会撞上。&lt;/li&gt;
-&lt;li&gt;「换新CM」换不了时会说为什么（比如 TradingView 没开），不再点了没反应。&lt;/li&gt;
-&lt;li&gt;「定位」「清除」两颗修好：Claude 12-23 更新后要两秒多才交出输入框，原来等不到就放弃。现在长条露着就提前接好，按下去马上动。&lt;/li&gt;
-&lt;li&gt;「保存到」「TV 存到」名单里，用不了的文件夹集中放在最下面，能用的都在上面。&lt;/li&gt;
-&lt;li&gt;「选项」菜单短了：保存目录、透明、完整、最小化外面都有，菜单里不再重复；换目录点长条「保存到」右边的上下箭头。&lt;/li&gt;
-&lt;li&gt;时间读准的直接进 CSV；标签前面多认出一个字、同一个标签认成两个，都不再连累准的数据。&lt;/li&gt;
-&lt;li&gt;标注：连着贴不会贴到图外面；选中一段底字，「底字」开关跟着它显示，点一下就改过来。&lt;/li&gt;
+&lt;li&gt;「TV 存到」选的盘没插时，图和每日总表自动先存「下载/USTV投图夹」，紫竹照常收；没有这个夹的电脑先存「文稿/TV截图」。&lt;/li&gt;
+&lt;li&gt;盘插回来，图自动搬回原来的文件夹：先拷、比过一字不差才去掉本机那份；盘上的总表自动补齐。&lt;/li&gt;
+&lt;li&gt;盘没插的时候打开软件，近 10 天的总表也会补进先存的那个夹。&lt;/li&gt;
+&lt;li&gt;开始时间标签让买卖钮盖住一半的，照同一块的结束时间补出来，进 CSV。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.490/vbshot-internal_v0.2.4.490.dmg" sparkle:edSignature="yKYSS1rd9kfoW6m2qxBTSOIb8X/2yyA3z1s6DR6wS6FXO9ULvq7CmZaJfCz70+WaKWXos3U+xLwKeX2o3lT1Cw==" length="11381625" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.492/vbshot-internal_v0.2.4.492.dmg" sparkle:edSignature="l7IHUblsGdpaPlbeWiD56VM+GDo3X7vdJ8rkUT2sPA1k7ok9xeLgMp9Zj2OF6Kfjib2AqVBODaT2lngcylb9Bw==" length="11392654" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
