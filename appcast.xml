@@ -3,19 +3,20 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.494</title>
-      <pubDate>Fri, 25 Dec 2026 02:02:08 +0800</pubDate>
-      <sparkle:version>202612250152</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.494</sparkle:shortVersionString>
+      <title>0.2.4.499</title>
+      <pubDate>Fri, 25 Dec 2026 08:29:21 +0800</pubDate>
+      <sparkle:version>202612250818</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.499</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;紫竹换了收图目录，截屏自动跟着换&lt;/h3&gt;
+      <description>&lt;h3&gt;总表存好才给紫竹读，时间都换成纽约时间&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;你在紫竹里换掉收图的文件夹，截屏的「TV 存到」跟着改，并弹条说一声；原来的图留在原处。&lt;/li&gt;
-&lt;li&gt;你自己选了紫竹不收的文件夹，不改你的，只提醒一次。&lt;/li&gt;
-&lt;li&gt;没有时间标签的老图：上下两格不是同一只产品的，不再互相借时间；借来的时间和前后块对不上的，不进 CSV。&lt;/li&gt;
+&lt;li&gt;截图时总表标「正在写」，全部存好才标「紫竹可用」，紫竹不会读到一半。&lt;/li&gt;
+&lt;li&gt;总表最后多一列「时区」，写明这一行已经是纽约时间。以前的行不动。&lt;/li&gt;
+&lt;li&gt;老 CM 的图：图上不是纽约时间的，换成纽约时间再记；拿不准的空着，不进总表。&lt;/li&gt;
+&lt;li&gt;老 CM 的图：截屏的窗口盖在 TradingView 上，也能读到时间。读的时候窗口会先透明一下，读完恢复。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.494/vbshot-internal_v0.2.4.494.dmg" sparkle:edSignature="D5moviEVDQ2fRVrbGdh6sBnM0d2iOHYT0mjcyBmlLLtWhPo5sfMKAxIMpRELGs2ruN6cY6fEqkSD41IhR45+Ag==" length="11420179" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.499/vbshot-internal_v0.2.4.499.dmg" sparkle:edSignature="XMi/AndLtItvNsG/iQHKVMn/5RZAUGP2Pf7mcqnXK9+ck9HBU/+14E150S1LMsuCGYSwE6WgVdwDrdSXI2UXBw==" length="11521584" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
