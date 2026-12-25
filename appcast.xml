@@ -3,18 +3,18 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.501</title>
-      <pubDate>Fri, 25 Dec 2026 21:19:56 +0800</pubDate>
-      <sparkle:version>202612252112</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.501</sparkle:shortVersionString>
+      <title>0.2.4.503</title>
+      <pubDate>Sat, 26 Dec 2026 01:30:23 +0800</pubDate>
+      <sparkle:version>202612260003</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.503</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;装好新版，不再自己去扫 TradingView&lt;/h3&gt;
+      <description>&lt;h3&gt;时间标签被挡住的紫竹，也读得出时间&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;原来每装一个新版，第一次打开会自己把 TradingView 的页全翻一遍。这一段删掉了。&lt;/li&gt;
-&lt;li&gt;现在只有你点「换新CM」，它才会翻页。&lt;/li&gt;
+&lt;li&gt;紫竹的时间标签被买卖按钮压住、被右边切掉的，也读得出开始、结束时间，进总表。&lt;/li&gt;
+&lt;li&gt;这样的紫竹原来会整块漏掉，或者写成「开头在图外」「还没走完」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.501/vbshot-internal_v0.2.4.501.dmg" sparkle:edSignature="N+qYhJ2HuTimgYJIuVCoUXMn0etj5vaoIdf9yYymkW5wkLidmkyCSek7YPXQwmoIN7Amo8Dc/3s0XtFoR1gECQ==" length="11518389" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.503/vbshot-internal_v0.2.4.503.dmg" sparkle:edSignature="GNhvVB7nPOs6qBUuQn1ytYGEZjYg4oyvvBafzLe5XvrHvgk/tx+E2VI1NSKBjANrw2Z1oGWjIkJi239u0sKPCQ==" length="11553309" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
