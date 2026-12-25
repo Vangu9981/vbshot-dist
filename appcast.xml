@@ -3,18 +3,18 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.500</title>
-      <pubDate>Fri, 25 Dec 2026 08:39:26 +0800</pubDate>
-      <sparkle:version>202612250830</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.500</sparkle:shortVersionString>
+      <title>0.2.4.501</title>
+      <pubDate>Fri, 25 Dec 2026 21:19:56 +0800</pubDate>
+      <sparkle:version>202612252112</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.501</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;两个文件夹名单：新增放第一，TV 文件夹用蓝字&lt;/h3&gt;
+      <description>&lt;h3&gt;装好新版，不再自己去扫 TradingView&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;点开「保存到」「TV 存到」的名单，「新增文件夹…」放在最上面一行，不用拉到底。&lt;/li&gt;
-&lt;li&gt;「TV 存到」名单里，TV 文件夹都用蓝字；在用的那条看前面的橘色圆勾。&lt;/li&gt;
+&lt;li&gt;原来每装一个新版，第一次打开会自己把 TradingView 的页全翻一遍。这一段删掉了。&lt;/li&gt;
+&lt;li&gt;现在只有你点「换新CM」，它才会翻页。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.500/vbshot-internal_v0.2.4.500.dmg" sparkle:edSignature="gzEUyequJDUC6Q9zNEZuYNL6jSLfoR5QRoG75Jbvwv6GXn31u35gwhFSkkjMStMFl2ADsqTUnmTDDZmgkxpaDQ==" length="11526791" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.501/vbshot-internal_v0.2.4.501.dmg" sparkle:edSignature="N+qYhJ2HuTimgYJIuVCoUXMn0etj5vaoIdf9yYymkW5wkLidmkyCSek7YPXQwmoIN7Amo8Dc/3s0XtFoR1gECQ==" length="11518389" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
