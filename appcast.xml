@@ -3,18 +3,19 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.504</title>
-      <pubDate>Sat, 26 Dec 2026 11:11:22 +0800</pubDate>
-      <sparkle:version>202612260139</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.504</sparkle:shortVersionString>
+      <title>0.2.4.505</title>
+      <pubDate>Sat, 26 Dec 2026 15:28:28 +0800</pubDate>
+      <sparkle:version>202612261131</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.505</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;截 TradingView 不再丢掉整页&lt;/h3&gt;
+      <description>&lt;h3&gt;断线的框会自己点掉再截&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;有时一页只截了第一个时间，后面的时间都按不动，整页就跳过。现在会重新找到时间按钮，接着截。&lt;/li&gt;
-&lt;li&gt;截完按回原来的时间，也照这样修了。&lt;/li&gt;
+&lt;li&gt;几台电脑用同一个 TradingView 账号时，会先弹「恢复连接」，再弹「会话断开」，钮上写「连接」。原来只点第一个，后面的图中间都挡着框。现在两个都点，图回来了再截。&lt;/li&gt;
+&lt;li&gt;截到一半才弹出来的，这张不存，点掉以后重截。&lt;/li&gt;
+&lt;li&gt;点了几次还在的（多半是另一台电脑在抢着连），这页不截，条上写明原因。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.504/vbshot-internal_v0.2.4.504.dmg" sparkle:edSignature="cOXtowreOK1FBGVc8sqBsn3uwT+cRizSGfxufdpVg4x8Rz2BAEbLu09mltHwve4Mqny5HdeqkmRllV3QGkzFAw==" length="11548547" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.505/vbshot-internal_v0.2.4.505.dmg" sparkle:edSignature="nkbpVdQrZOWAwR4zc/Q9Y8kcnXXsMgtzLYumYTgj0uQk2YHS9GZSSsxHJOynMtqgM7R1swmSDfOI32dtdbDeCQ==" length="11565302" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
