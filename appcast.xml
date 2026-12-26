@@ -3,19 +3,28 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.505</title>
-      <pubDate>Sat, 26 Dec 2026 15:28:28 +0800</pubDate>
-      <sparkle:version>202612261131</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.505</sparkle:shortVersionString>
+      <title>0.2.4.506</title>
+      <pubDate>Sat, 26 Dec 2026 19:03:26 +0800</pubDate>
+      <sparkle:version>202612261850</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.506</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;断线的框会自己点掉再截&lt;/h3&gt;
+      <description>&lt;h3&gt;自动加 CMBV&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;几台电脑用同一个 TradingView 账号时，会先弹「恢复连接」，再弹「会话断开」，钮上写「连接」。原来只点第一个，后面的图中间都挡着框。现在两个都点，图回来了再截。&lt;/li&gt;
-&lt;li&gt;截到一半才弹出来的，这张不存，点掉以后重截。&lt;/li&gt;
-&lt;li&gt;点了几次还在的（多半是另一台电脑在抢着连），这页不截，条上写明原因。&lt;/li&gt;
+&lt;li&gt;「换新CM」改成「加CMBV」，现在是真的加：所有屏、所有页，八层的页每一层缺 CMBV 就加一个，有的跳过。&lt;/li&gt;
+&lt;li&gt;老 CM 不动。加完核对，跟标准样子不一样就撤掉，不存盘。&lt;/li&gt;
+&lt;li&gt;账号里没有 CMBV，就把软件里带的那份存进去再加。&lt;/li&gt;
+&lt;li&gt;截图走到缺 CMBV 的页，先加好再截。刚装好、刚打开不会自己翻页，打开之前就过了的定时点也不补截。&lt;/li&gt;
+&lt;li&gt;Pine 编辑器里没起名字的草稿，先帮你另存成「草稿_日期时间」；起了名字、还没存的不动，会告诉你。&lt;/li&gt;
+&lt;li&gt;这页原来有没存的改动，加完会一起存。旧版的 CMBV 只报出来，不换。&lt;/li&gt;
+&lt;li&gt;第一次点，系统可能弹「直接访问屏幕和音频」，会打断这一遍。点「允许」，再点一次「加CMBV」。&lt;/li&gt;
+&lt;li&gt;跑完报总数：几屏、几页、几层，哪一层没加上写清楚。中途动鼠标会停下，下次接着补。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;老 CM 的页不存图、不写表&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;图上有紫块、没有 CMBV 时间标签的页，一张不存、一行不写，截完会告诉你是哪些页。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.505/vbshot-internal_v0.2.4.505.dmg" sparkle:edSignature="nkbpVdQrZOWAwR4zc/Q9Y8kcnXXsMgtzLYumYTgj0uQk2YHS9GZSSsxHJOynMtqgM7R1swmSDfOI32dtdbDeCQ==" length="11565302" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.506/vbshot-internal_v0.2.4.506.dmg" sparkle:edSignature="F4b0P6gIzAgBgHsjTqUDPho12CU6rOBuO8QIJIkGLUfbq2YxRcSiDeyAjmMCgRWNpY2R0X51HguSm/fLmQzsDQ==" length="11783005" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
