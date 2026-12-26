@@ -3,18 +3,18 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.503</title>
-      <pubDate>Sat, 26 Dec 2026 01:30:23 +0800</pubDate>
-      <sparkle:version>202612260003</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.503</sparkle:shortVersionString>
+      <title>0.2.4.504</title>
+      <pubDate>Sat, 26 Dec 2026 11:11:22 +0800</pubDate>
+      <sparkle:version>202612260139</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.504</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;时间标签被挡住的紫竹，也读得出时间&lt;/h3&gt;
+      <description>&lt;h3&gt;截 TradingView 不再丢掉整页&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;紫竹的时间标签被买卖按钮压住、被右边切掉的，也读得出开始、结束时间，进总表。&lt;/li&gt;
-&lt;li&gt;这样的紫竹原来会整块漏掉，或者写成「开头在图外」「还没走完」。&lt;/li&gt;
+&lt;li&gt;有时一页只截了第一个时间，后面的时间都按不动，整页就跳过。现在会重新找到时间按钮，接着截。&lt;/li&gt;
+&lt;li&gt;截完按回原来的时间，也照这样修了。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.503/vbshot-internal_v0.2.4.503.dmg" sparkle:edSignature="GNhvVB7nPOs6qBUuQn1ytYGEZjYg4oyvvBafzLe5XvrHvgk/tx+E2VI1NSKBjANrw2Z1oGWjIkJi239u0sKPCQ==" length="11553309" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.504/vbshot-internal_v0.2.4.504.dmg" sparkle:edSignature="cOXtowreOK1FBGVc8sqBsn3uwT+cRizSGfxufdpVg4x8Rz2BAEbLu09mltHwve4Mqny5HdeqkmRllV3QGkzFAw==" length="11548547" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
