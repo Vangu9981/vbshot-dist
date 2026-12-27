@@ -3,54 +3,30 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.507</title>
-      <pubDate>Sun, 27 Dec 2026 11:10:58 +0800</pubDate>
-      <sparkle:version>202612271104</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.507</sparkle:shortVersionString>
+      <title>0.2.4.508</title>
+      <pubDate>Sun, 27 Dec 2026 14:08:48 +0800</pubDate>
+      <sparkle:version>202612271401</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.508</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;一点全加、一点全拿掉：+CM、-CM&lt;/h3&gt;
+      <description>&lt;h3&gt;「+CM」「-CM」不再一页页切屏，页多也不卡&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;蓝框第一行右边多两颗钮。点「+CM」，TradingView 开着的每一屏、每一页、每一层都加上 CMBV；点「-CM」全部拿掉。可以来回点。「选项」菜单里也有。&lt;/li&gt;
-&lt;li&gt;先把 TradingView 打开、账号登录好。头一次会先讲清楚要做什么，点「同意，开始」才做。&lt;/li&gt;
-&lt;li&gt;做的时候别动鼠标键盘。一般十几秒，刚重开马上又点要二十多秒。做完 TradingView 关一下再打开，几屏几页都在；原来全屏的，有的可能变成普通窗口，要自己再放大。&lt;/li&gt;
-&lt;li&gt;老 CM 一个参数都不动，没开着的页不碰。每页改之前先存一份原样。&lt;/li&gt;
-&lt;li&gt;有没存的改动会先停下来告诉你，按一下 TradingView 的「保存」再点。&lt;/li&gt;
-&lt;li&gt;CMBV 换了新的一版：整块紫色一出来，开始、结束两条线和时间跟着一起出来；三角形、细线不标；倒回历史也一样。点一次「+CM」，旧的会自动换成新的。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;紫块时间少漏、少错&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;时间标签让「買入」框、缩放钮、黑均线盖住一部分的，照样读得出，进总表。&lt;/li&gt;
-&lt;li&gt;别的软件窗口盖着 TradingView，也能读。你没在用鼠标键盘时，会把鼠标停到 TradingView 空的地方，读完放回；你在用就不动它。&lt;/li&gt;
-&lt;li&gt;还在长的块，结束写最右那根 K 线的时间，「还没走完」写「是」。图往左拖过、右边没有空的，写不准就不写，写「待核对」。&lt;/li&gt;
-&lt;li&gt;读到一半点了暂停，没读完的写「待核对」，点继续也不接着读，请再截一次。&lt;/li&gt;
-&lt;li&gt;读到的日子跟图底下的时间轴明显对不上，就不写。&lt;/li&gt;
-&lt;li&gt;只看得见结束的大块照旧进总表：开始写图最左边的时间，「开头在图外」写「是」。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;该存的存，不该存的不存&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;TradingView 弹「尚未安裝最新更新」盖着图，先关掉再截，不点「下載」。关不掉的不存，截完告诉你。&lt;/li&gt;
-&lt;li&gt;八层页里有一层没加 CMBV，这页不存图，截完告诉你哪几个产品。&lt;/li&gt;
-&lt;li&gt;有大块却没读到时间，多等 5 秒再看。还没有就照存，写清第几层。&lt;/li&gt;
-&lt;li&gt;等了 15 秒图还没画满：图存下来，这张不写进表，截完告诉你哪个产品、哪个周期，要再截一次。原来会照写，还可能说成「没有紫块」。&lt;/li&gt;
-&lt;li&gt;倒带、补历史时左边还没画出来，最多多等 15 秒。还没有就写「待核对」，不当成「开头在图外」。&lt;/li&gt;
-&lt;li&gt;时间没认出的，7 颗钮、蓝色截屏、倒带、补历史都会告诉你是哪张、哪一层。&lt;/li&gt;
-&lt;li&gt;认字的准确档用不了时，截完说一句，下一遍自动再试。原来不说。&lt;/li&gt;
+&lt;li&gt;原来（507）要把每一页翻到眼前看一遍，页多时一直切屏，等满两分钟就停下，按钮变灰，加上的也看不见。现在不翻页了，开着几百页也是一次改完。&lt;/li&gt;
+&lt;li&gt;先把 TradingView 打开、账号登录好。点「+CM」或「-CM」后，TradingView 会自己关掉，只开一页改账号，改完再把原来的几屏几页都摆回来。没存的改动它退出时自己会先存好，不用先按「保存」。&lt;/li&gt;
+&lt;li&gt;做的时候别动鼠标键盘，也别画线、换产品：那几十秒里改的不会存。蓝框里写着做到第几页。试过 11 屏 142 页，从点下去到重新打开 35 到 40 秒；图全部出来还要看 TradingView 自己多快。&lt;/li&gt;
+&lt;li&gt;要停就点蓝框里的「停」：手上这几页存完就收，不留半页。再点一次接着做剩下的，也可以点「-CM」全部退回。&lt;/li&gt;
+&lt;li&gt;加了不会丢，减了不会回来：TradingView 退出时会拿旧样子再存一遍，把刚改的盖掉，这个已经避开。&lt;/li&gt;
+&lt;li&gt;页很多又连着点好几遍，TradingView 的服务器会嫌太快，有的页签写「没有找到图表」。CMBV 没丢，过 5 分钟退出再开就好，软件会提醒有几页。&lt;/li&gt;
+&lt;li&gt;两个版面同名的也能加了，原来两个都不动。&lt;/li&gt;
+&lt;li&gt;碰到「会话断开」盖住图，软件自己点「连接」或「重新连接」。「获取更多连接」是买升级，不点。&lt;/li&gt;
+&lt;li&gt;做到哪一步、哪一页用了几秒都记进日志，自己传回主机，出了问题看得到。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;还没做好的&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;紫块的开头滑出屏幕左边后，TradingView 自己不画那片紫色，只看得见结束线和时间。往左拖一点，整块就出来了。&lt;/li&gt;
-&lt;li&gt;账号里有两个版面同名的，分不出开着的是哪一个，两个都不动，会告诉你名字。&lt;/li&gt;
-&lt;li&gt;「完整」窗口开着时会一直占用一个处理器核心，506 就有，还没修。平时用「简约」。&lt;/li&gt;
-&lt;li&gt;K 线画满了、紫色指标还没出来的，这一包拦不住，照样会截、会漏块，也不会提醒。下一包修。&lt;/li&gt;
-&lt;li&gt;时间轴上的日子认不出时，靠标签动没动过来判。日子对、钟点错的还拦不住。&lt;/li&gt;
-&lt;li&gt;旧版写进总表的时间有些是错的，已查到 21 行。507 不会自动改，之后另外更正。&lt;/li&gt;
-&lt;li&gt;刚上市、历史很短的产品，图本来就画不满，这一包也会当成没画满，不进表。下一包改。&lt;/li&gt;
-&lt;li&gt;自动盯屏时图一直画不满，会一轮一轮再试，界面上不提醒，只记在日志里。下一包改。&lt;/li&gt;
-&lt;li&gt;不是八层的页只存图，不标时间，不进表。&lt;/li&gt;
-&lt;li&gt;同一个账号别在两台电脑同时开 TradingView，会弹「会话断开」盖住图。软件会自己点「连接」再截。&lt;/li&gt;
+&lt;li&gt;还没存成版面的页、别人分享给你的版面，存不进去，会告诉你有几页。&lt;/li&gt;
+&lt;li&gt;「完整」窗口里没有这两颗钮，要切到「简约」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.507/vbshot-internal_v0.2.4.507.dmg" sparkle:edSignature="S8UG8rWUOGp0fq1krURCP6/DKtsu5UfapNGfGnbdjzk0BdxtjWzuEcQc6TpRlwGR2y8YJjO57Pj8s0ZPtAwwDA==" length="11903110" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.508/vbshot-internal_v0.2.4.508.dmg" sparkle:edSignature="Fwuk6TjLyJdWR57pWR8AYYnc1Ac0/jbV9hPYV2d2OWnKaewremgzaWSDJ8guYIdqlosleqXzyEGHVj5HiazODA==" length="11973732" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
