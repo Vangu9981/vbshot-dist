@@ -3,12 +3,16 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.518</title>
-      <pubDate>Mon, 28 Dec 2026 22:17:26 +0800</pubDate>
-      <sparkle:version>202612282146</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.518</sparkle:shortVersionString>
+      <title>0.2.4.519</title>
+      <pubDate>Tue, 29 Dec 2026 05:21:05 +0800</pubDate>
+      <sparkle:version>202612290505</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.519</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;自动截图快了&lt;/h3&gt;
+      <description>&lt;h3&gt;TV 截图放慢一点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;图画好以后，固定停 1 秒，才点下一个时间、下一页。原来画好马上就点。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;自动截图快了&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;一页只在头一张跳一次最新，后面跟手动截图一样，图画好就点下一个。原来每换一个时间都把八层重跳一遍。&lt;/li&gt;
 &lt;li&gt;没有新紫竹的，照旧不重复存。&lt;/li&gt;
@@ -94,7 +98,7 @@
 &lt;li&gt;「完整」窗口里没有「+CM」「-CM」，要切到「简约」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.518/vbshot-internal_v0.2.4.518.dmg" sparkle:edSignature="wSbHbOrgay+Yk4lqpoD/1ZWnf7IvHuERdE9oYW707PWqr5yCqZS1vo2gUYe8RZeyRgDtzKqKWZHkWs7CNA7KCg==" length="12596108" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.519/vbshot-internal_v0.2.4.519.dmg" sparkle:edSignature="1Q4FcFVau3h8iXLlwOOUALlF7od9FW2/ZUBsm8TiVsY0wNsDigEuHysXnnY3Q2+MvcHjy3Rxw8gZNm1Hd+8oDQ==" length="12596477" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
