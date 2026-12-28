@@ -3,12 +3,23 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.517</title>
-      <pubDate>Mon, 28 Dec 2026 19:49:40 +0800</pubDate>
-      <sparkle:version>202612281920</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.517</sparkle:shortVersionString>
+      <title>0.2.4.518</title>
+      <pubDate>Mon, 28 Dec 2026 22:17:26 +0800</pubDate>
+      <sparkle:version>202612282146</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.518</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;「TV 存到」自动跟着 USTV&lt;/h3&gt;
+      <description>&lt;h3&gt;自动截图快了&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;一页只在头一张跳一次最新，后面跟手动截图一样，图画好就点下一个。原来每换一个时间都把八层重跳一遍。&lt;/li&gt;
+&lt;li&gt;没有新紫竹的，照旧不重复存。&lt;/li&gt;
+&lt;li&gt;有大块、没有时间标签的，只多等 1 秒，原来等 5 秒。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;文件夹写全在哪&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;「新增文件夹」「保存到」「TV 存到」和「完整」窗口，写明哪台电脑、哪块盘、完整路径。查不出是哪台的写查不出，不猜。&lt;/li&gt;
+&lt;li&gt;名单每行加高四成。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;「TV 存到」自动跟着 USTV&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;自动存 USTV 正在用的那条，它换，这里跟着换，不用人选。原来的图留在原处。要 USTV 1.2.170 起才有，没有的照旧。&lt;/li&gt;
 &lt;li&gt;名单里列出 USTV 的几条、每条什么状态、正在用哪条。旁边两个按钮点一下，马上重新选回正在用的那条。&lt;/li&gt;
@@ -77,14 +88,13 @@
 &lt;/ul&gt;
 &lt;h3&gt;还没做好的&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;自动截图还慢，测试机上一张约 23 秒：每换一个时间都把八层重新跳到最新。下一包改。手动一张约 3.5 秒。&lt;/li&gt;
 &lt;li&gt;倒补会往回翻了，但慢。&lt;/li&gt;
 &lt;li&gt;标签盖得太紧的，时间还是读不出，写「待核对」，一页里有几张。&lt;/li&gt;
 &lt;li&gt;以前已经写错的行没有自动改。&lt;/li&gt;
 &lt;li&gt;「完整」窗口里没有「+CM」「-CM」，要切到「简约」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.517/vbshot-internal_v0.2.4.517.dmg" sparkle:edSignature="NqkJMm0cm8UCEHMiM4xWP8/YnL9XBvD0QW8D8aBM65c4dnMrQyDS0Gjq5Qrf6fhsYtoTT3d2xYmD8nJcPMT+Aw==" length="12504115" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.518/vbshot-internal_v0.2.4.518.dmg" sparkle:edSignature="wSbHbOrgay+Yk4lqpoD/1ZWnf7IvHuERdE9oYW707PWqr5yCqZS1vo2gUYe8RZeyRgDtzKqKWZHkWs7CNA7KCg==" length="12596108" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
