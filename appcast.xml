@@ -3,30 +3,45 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.508</title>
-      <pubDate>Sun, 27 Dec 2026 14:08:48 +0800</pubDate>
-      <sparkle:version>202612271401</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.508</sparkle:shortVersionString>
+      <title>0.2.4.509</title>
+      <pubDate>Mon, 28 Dec 2026 10:09:16 +0800</pubDate>
+      <sparkle:version>202612272043</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.509</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;「+CM」「-CM」不再一页页切屏，页多也不卡&lt;/h3&gt;
+      <description>&lt;h3&gt;屏多会跑完所有的屏&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;原来（507）要把每一页翻到眼前看一遍，页多时一直切屏，等满两分钟就停下，按钮变灰，加上的也看不见。现在不翻页了，开着几百页也是一次改完。&lt;/li&gt;
-&lt;li&gt;先把 TradingView 打开、账号登录好。点「+CM」或「-CM」后，TradingView 会自己关掉，只开一页改账号，改完再把原来的几屏几页都摆回来。没存的改动它退出时自己会先存好，不用先按「保存」。&lt;/li&gt;
-&lt;li&gt;做的时候别动鼠标键盘，也别画线、换产品：那几十秒里改的不会存。蓝框里写着做到第几页。试过 11 屏 142 页，从点下去到重新打开 35 到 40 秒；图全部出来还要看 TradingView 自己多快。&lt;/li&gt;
-&lt;li&gt;要停就点蓝框里的「停」：手上这几页存完就收，不留半页。再点一次接着做剩下的，也可以点「-CM」全部退回。&lt;/li&gt;
-&lt;li&gt;加了不会丢，减了不会回来：TradingView 退出时会拿旧样子再存一遍，把刚改的盖掉，这个已经避开。&lt;/li&gt;
-&lt;li&gt;页很多又连着点好几遍，TradingView 的服务器会嫌太快，有的页签写「没有找到图表」。CMBV 没丢，过 5 分钟退出再开就好，软件会提醒有几页。&lt;/li&gt;
-&lt;li&gt;两个版面同名的也能加了，原来两个都不动。&lt;/li&gt;
-&lt;li&gt;碰到「会话断开」盖住图，软件自己点「连接」或「重新连接」。「获取更多连接」是买升级，不点。&lt;/li&gt;
-&lt;li&gt;做到哪一步、哪一页用了几秒都记进日志，自己传回主机，出了问题看得到。&lt;/li&gt;
+&lt;li&gt;原来（508）TradingView 自己换了标题，软件当成你在换页，跑两页就停。现在认窗口本身，每一屏、每一页都走到。&lt;/li&gt;
+&lt;li&gt;人点的那一遍不再满 30 分钟就停，跑完为止。中途停了，会写停在哪一屏哪一页、还差几页。&lt;/li&gt;
+&lt;li&gt;单屏、页多、全能、线屏多、线单屏、只看用的是同一套，一起改了。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;小条放在屏幕顶上，翻屏时不再消失&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;原来读时间时整条变透明。现在十字线自己绕开小条，小条一直在。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;一台电脑只留一份&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;挂上比现在旧的、或一样的安装盘，软件会说「这个安装盘是旧的」，自己把盘推出。&lt;/li&gt;
+&lt;li&gt;挂上更新的安装盘，会问要不要装。点「装上」就换成新的，旧的挪进废纸篓。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;「-CM」用红字&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;没点的时候，两颗钮都是普通样子，「-CM」只有字是红的。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;时间和总表更准&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;两块紫不再并成一条，开头在图上的不再写成「开头在图外」。&lt;/li&gt;
+&lt;li&gt;细尖、窄柱不再报「没读到标签」；真是整块、时间标签没有或者被买卖价框挡住的，图照存，报「待核」，写明哪一层。以前有的会当成没紫块、没存图。&lt;/li&gt;
+&lt;li&gt;刚上市、前面没数据的产品，不再等 15 秒，也不再报「没画完」。&lt;/li&gt;
+&lt;li&gt;倒补还不能用：不会往回翻，下一版修。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;还没做好的&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;还没存成版面的页、别人分享给你的版面，存不进去，会告诉你有几页。&lt;/li&gt;
-&lt;li&gt;「完整」窗口里没有这两颗钮，要切到「简约」。&lt;/li&gt;
+&lt;li&gt;以前已经写错的行没有自动改。&lt;/li&gt;
+&lt;li&gt;偶尔有一层线和时间出来了，紫块还没画出来就截了，下一版改。&lt;/li&gt;
+&lt;li&gt;「完整」窗口里没有「+CM」「-CM」，要切到「简约」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.508/vbshot-internal_v0.2.4.508.dmg" sparkle:edSignature="Fwuk6TjLyJdWR57pWR8AYYnc1Ac0/jbV9hPYV2d2OWnKaewremgzaWSDJ8guYIdqlosleqXzyEGHVj5HiazODA==" length="11973732" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.509/vbshot-internal_v0.2.4.509.dmg" sparkle:edSignature="2a8AEPEL0QJ3/HyQFGNlkjfTiWLdOfB2mBKA5toCYXcMQio3NXOeaX8+UQWboGRqHYxEZkQocpgVA5skl0DHDg==" length="12046005" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
