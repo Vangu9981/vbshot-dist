@@ -3,40 +3,17 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.525</title>
-      <pubDate>Wed, 30 Dec 2026 05:14:57 +0800</pubDate>
-      <sparkle:version>202612300504</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.525</sparkle:shortVersionString>
+      <title>0.2.4.526</title>
+      <pubDate>Wed, 30 Dec 2026 06:10:46 +0800</pubDate>
+      <sparkle:version>202612300602</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.526</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;快捷条&lt;/h3&gt;
+      <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;「保存到」「TV 存到」的文件夹名单：第一行只写文件夹的名字，蓝字；第二行从电脑名、哪块盘一路写到最里面，整条在一行里。&lt;/li&gt;
-&lt;li&gt;想看现在是哪一版，点「选项」，最后一行写着，像「升级和安装…（现在 v0.2.4.525）」。快捷条面上照旧不放版本号；完整窗口左下角一直有。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;补记（523 改的，随 524 发了）：认时间&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;图上铺着灰底的地方，粗的十字线原来认不出来，时间读不到。现在拿存下来的真图核过，灰底上也认得出。&lt;/li&gt;
-&lt;li&gt;图最左边那根：几层一起读时，原来只有一层读得到。现在没读到的一层一层再读。&lt;/li&gt;
-&lt;li&gt;同一层左边还有别的块、开始标签被按钮盖住的，原来会错写成图最左边那根的时间。现在写「待核对」。&lt;/li&gt;
-&lt;li&gt;在一台机上真截过 18 张：45 分以下的 12 张，图最左边那根都读到，手工核过的 6 张时间一样；2 小时到日线有 4 张没读全，标签被「賣出、買入」按钮盖住，照旧写「待核对」，不猜。SU22 64 那种灰底页还没真截过。&lt;/li&gt;
-&lt;li&gt;右下角的钟写的是纽约时间的，不再多放一次十字线对时区，每张少等约半秒。同样 10 个周期，软件自己花的时间从每张 1.21 秒降到 0.74 秒。&lt;/li&gt;
-&lt;li&gt;主窗口拉得很大、把 TradingView 全盖住时，那一遍的时间原来全读不到。现在这种时候主窗口会先隐去，跑完、暂停、停止自己回来；快捷条和「暂停／停止」那条一直在。中途想看主窗口，点程序坞图标就出来，但那一遍后面的时间可能读不到。&lt;/li&gt;
-&lt;li&gt;还是没读到的，会留下当时那一小块画面，好查原因。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;补记（523 改的，随 524 发了）：还没改的&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;按「暂停」停住的那一张，图最左边那根会写「待核对」，不会写错。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;补记（523 改的，随 524 发了）：「CMBV 不对」的红字&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;新的一遍一开始就清掉，截到哪页再写哪页。不再留着上一遍的。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;补记（523 改的，随 524 发了）：升级&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;点「安装更新」时，不再弹「可以装新版，装上／先不装」。自己插安装盘照旧会问。&lt;/li&gt;
+&lt;li&gt;在快捷条上点升级，装好后回到快捷条。原来电脑忙的时候会停在完整窗口，要自己再点一下「简约」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.525/vbshot-internal_v0.2.4.525.dmg" sparkle:edSignature="/a5slKPwBCpeh+yZZGXEQGHgK4qPCXRGQNRua78vjn0HWTQmUwE+tm1nDOv/TfFPDVBeiuT5Ezg0HSCVxSP6Bg==" length="12682141" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.526/vbshot-internal_v0.2.4.526.dmg" sparkle:edSignature="6Ej7x2M0Oa3rlcjDiMIbB8hjAm9t7mviaE1FMwPwPi46UCap3UENU7GB+1yAsRP7RvFYaPvd97cFrF/wThg3BQ==" length="12691348" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
