@@ -3,41 +3,21 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.521</title>
-      <pubDate>Tue, 29 Dec 2026 07:30:32 +0800</pubDate>
-      <sparkle:version>202612290718</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.521</sparkle:shortVersionString>
+      <title>0.2.4.524</title>
+      <pubDate>Tue, 29 Dec 2026 13:07:54 +0800</pubDate>
+      <sparkle:version>202612291225</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.524</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;只截 M1 到 M20&lt;/h3&gt;
+      <description>&lt;h3&gt;简约条&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;快捷条「MHD」右边多了一个勾「M1-20」。只勾它，每页只截 11 张：1 到 5 分、7 到 10 分、15 分、20 分。&lt;/li&gt;
-&lt;li&gt;只勾「MHD」，还是截 30 分到 1 天那 7 张。两个都勾、都不勾，18 张全截。记住，下次打开照旧。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;点得多快可以选&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;「截全部页」右边多了「速度」，0.1 秒到 1 秒，平常是 1 秒。图画好以后停这么久，再点下一个时间、下一页。&lt;/li&gt;
-&lt;li&gt;截着的时候也能改，下一次点就照新的。图没画好照样等，不会截没画完的。倒补不受它管。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;「保存到」「TV 存到」的名单&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;底是实的，不再半透明。&lt;/li&gt;
-&lt;li&gt;最上面「新增文件夹…」固定，下面怎么滚它都不动。&lt;/li&gt;
-&lt;li&gt;每条的完整路径自己单独一行，太长就折行，一个字不省。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;快捷条拉窄&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;拉得很窄时「MHD」不再不见。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;自动截图&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;刻度在右边的页，自动截图不再停在头一个时间空等一分多钟。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;认时间&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;个别倒着的时间标签，读不成日子时会再读一次，少漏一条。&lt;/li&gt;
+&lt;li&gt;拉左右两边，多出来的宽给右边的状态框，文件夹那块不动。&lt;/li&gt;
+&lt;li&gt;「保存到」「TV 存到」两行外面加了一圈边框，合成一块。按住它的右边线，单独拉它的宽；拉过的宽会记住。&lt;/li&gt;
+&lt;li&gt;「+CM」「-CM」挪到第一排，在「倒补」后面。截图时变灰，不再消失。&lt;/li&gt;
+&lt;li&gt;状态框里的圆圈缩小，放到第一行开头，三行字都从左边框起。&lt;/li&gt;
+&lt;li&gt;第二行最前面写平均速度：平均几秒，这张几秒。框窄了先省掉后面的字。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.521/vbshot-internal_v0.2.4.521.dmg" sparkle:edSignature="yzo5aTammHlEkmQN3paWX7ief6HydAeLNOUaq8u6VFTNWCmuKQOc1r1jrdf2CZ/7FQgyQOFzD8Za2zxqHH4xCQ==" length="12625601" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.524/vbshot-internal_v0.2.4.524.dmg" sparkle:edSignature="mC2x7S870SimMnJF2tNjboM8405TKvNSh6+RudE3X0v26gnOV+7pGl7Tnj+mGo15bd4PHFcFeDBuJecmGPNkAg==" length="12674303" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
