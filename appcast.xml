@@ -3,17 +3,30 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.526</title>
-      <pubDate>Wed, 30 Dec 2026 06:10:46 +0800</pubDate>
-      <sparkle:version>202612300602</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.526</sparkle:shortVersionString>
+      <title>0.2.4.530</title>
+      <pubDate>Wed, 30 Dec 2026 18:18:23 +0800</pubDate>
+      <sparkle:version>202612301750</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.530</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;在快捷条上点升级，装好后回到快捷条。原来电脑忙的时候会停在完整窗口，要自己再点一下「简约」。&lt;/li&gt;
+&lt;li&gt;紫块的开始、结束时间让买卖按钮盖住，或者贴着图右边只露出半截的，读得到的多了，读到就写进总表。原来有一部分读对了又丢掉。图上那半截标签还是半截。&lt;/li&gt;
+&lt;li&gt;彩带只画出右边一截的图，不再当好图：会多等一会儿，还不行就重截，截完也写明没画完。&lt;/li&gt;
+&lt;li&gt;黑、绿、紫红、橙、蓝那些长彩带还没画出来的图，不再当好图：每层每种颜色分开看，跟刚截过的相近时间比，少了哪一条就等，补上了马上截。换成繁体、英文界面也认得出。&lt;/li&gt;
+&lt;li&gt;每一页截的头一张没得比，会多等一秒多，等彩带停下来再截；后面的图画齐了，发现头一两张截早了，那张不再算好图，这一页截完自动重截：好了换掉原来那张，总表也跟着改；没补成的写明没画完，不进总表。自动截图也一样等。&lt;/li&gt;
+&lt;li&gt;有的时间本来就比别的时间少一条彩带：30 分以内最多等 3 秒，再大的等一秒多，照截。跟同一个时间以前截的比还少，才算没画完，写明，翻页前重截一次。你自己去掉彩带、换了指标的，重截一样就不再等。&lt;/li&gt;
+&lt;li&gt;日线不跟别的时间比，彩带停稳了就截。&lt;/li&gt;
+&lt;li&gt;别的软件弹出「意外退出」、系统弹出授权框时，快捷条不再沉到 TradingView 后面：压着那个框就自己挪开，框关了回原处，「停止」一直按得到。&lt;/li&gt;
+&lt;li&gt;自动截图时，鼠标会停到 TradingView 的空白处，黑底的提示条不再拍进图里。截完放回原来的地方。你在动鼠标的时候不跟你抢。&lt;/li&gt;
+&lt;li&gt;截完写清楚：好的几张、没画完的几张（哪个产品哪个时间）、时间没认出的几张。&lt;/li&gt;
+&lt;li&gt;没画完的图，这一页截完会自动重截一次，截好了换掉原来那张，不多出一份。点了「停止」就不重截。&lt;/li&gt;
+&lt;li&gt;截完的结果条一直留着，等你点关掉，或者开始下一遍才收。&lt;/li&gt;
+&lt;li&gt;截的时候看得到第几张、共几张、平均几秒一张。&lt;/li&gt;
+&lt;li&gt;「选项」最底下加了「重启 vb截屏」「退出 vb截屏」。正在自动截图时点，会先停好、把手上那张存完再走；重启后还是快捷条。&lt;/li&gt;
+&lt;li&gt;正在截图、或还有图没写完的时候退出软件，会先存完再退。这时候关机或重新启动电脑，会被它挡一下：等它存完自己退了，再关一次机就行。盘没反应的，会问你再等等还是仍要退出。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.526/vbshot-internal_v0.2.4.526.dmg" sparkle:edSignature="6Ej7x2M0Oa3rlcjDiMIbB8hjAm9t7mviaE1FMwPwPi46UCap3UENU7GB+1yAsRP7RvFYaPvd97cFrF/wThg3BQ==" length="12691348" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.530/vbshot-internal_v0.2.4.530.dmg" sparkle:edSignature="5PTv01MOccDpATumwUK85KSHVBMXVOTTzXeVfDx0ssC2TBxyyU5TjTtXqwiyZlaIojp/zr4CsSVBselxsSONBQ==" length="12899452" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
