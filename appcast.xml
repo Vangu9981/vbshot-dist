@@ -3,26 +3,23 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.532</title>
-      <pubDate>Thu, 31 Dec 2026 09:40:04 +0800</pubDate>
-      <sparkle:version>202612310104</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.532</sparkle:shortVersionString>
+      <title>0.2.4.534</title>
+      <pubDate>Thu, 31 Dec 2026 12:06:19 +0800</pubDate>
+      <sparkle:version>202612311138</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.534</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;1 分钟图明明画齐了，不再说「长彩带没画齐」、不再叫你再截一次，那张的时间照常写进总表。1 分的图装不下大周期那么长的时间，本来就会少几种颜色。真没画齐的照旧拦住、重截。&lt;/li&gt;
-&lt;li&gt;TradingView 左下角的「快訊」提醒框盖住图，也认得出了：最多等 3 秒，不走就照存，截完写明哪张、第几层被盖住。原来一句没提。&lt;/li&gt;
-&lt;li&gt;刚点开始、一张还没截的头几秒又点了「停止」，条上会说一句「正在准备，截到第一张再点就停」。原来不停也不说。&lt;/li&gt;
-&lt;li&gt;右下角的钟被画线工具条盖住时，十字线读对的时间不再丢掉：用同一层看得清的标签对出是哪个时区，再写进总表。对不出来的照旧空着，不猜。&lt;/li&gt;
-&lt;li&gt;同一层两条结束线挨得很近的，各认各的标签。原来会把这一整层认对的时间也一起丢掉。后一条没有自己的标签、又读不出来的，照旧待核对。&lt;/li&gt;
-&lt;li&gt;TradingView 自己弹的提示条、促销框盖住图时，最多等 3 秒；不走就照存，截完写明哪张、第几层被盖住。不会替你点掉它，请你自己关。同一遍只等一回。&lt;/li&gt;
-&lt;li&gt;截完写的「时间没认出几张」，跟下面列的一张对一张。时间都写进总表的，不再说没认出。&lt;/li&gt;
-&lt;li&gt;没认出的写明是哪一层、左起第几块、哪一头。&lt;/li&gt;
-&lt;li&gt;没有紫块的图重截以后还是没有紫块，照旧不存，不再叫你再截一次。&lt;/li&gt;
-&lt;li&gt;点「重启」「退出」停下来的，不再写成「点了停止」。&lt;/li&gt;
+&lt;li&gt;紫竹的结束线跑到左上角「卖出」「买入」两颗钮的中间或后面，标签被钮盖住一半，现在多数认得出，时间照常写进总表。标签盖得太多、读不准的还是不写，空着让你核对。&lt;/li&gt;
+&lt;li&gt;结束时间明明露全了，因为和黑均线连在一起就没记的，现在会记上。&lt;/li&gt;
+&lt;li&gt;截图那一秒快捷条会透明一下，这时点「停止」就是停止，不会再点到底下 TradingView 的买卖钮上。&lt;/li&gt;
+&lt;li&gt;「只看」打开后整颗变橘黄底白字，关着是普通颜色，一眼看得出开没开。&lt;/li&gt;
+&lt;li&gt;「M1-20」后面多一个「D」，勾上只截日线，别的两个勾自己去掉。换不到日线的那页不存图，截完写明。&lt;/li&gt;
+&lt;li&gt;「速度」「补到」点开的单子字大了、行也高了，好点。&lt;/li&gt;
+&lt;li&gt;「截哪几页」点开，页码直接铺着，点一页就只截那页，再点另一页就是中间全截，不用先点「指定」再一下一下加。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.532/vbshot-internal_v0.2.4.532.dmg" sparkle:edSignature="C32NPKdVCX2Av0rlUJTeco4i0qY/VNbFY9GrbGPSTL7n0nWMLkVryxpCfQJFvTeoo+C/Sz8A+GQDHZf30jv6BA==" length="12948664" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.534/vbshot-internal_v0.2.4.534.dmg" sparkle:edSignature="IEBCiBXkUTpKy5A5yYTv/FonFq2pQUv4G+7mBRf7fLIc+UsYIP39xXOrQ8yUa82XqYVCYCSvFSDtzSex7CqxBw==" length="12982616" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
