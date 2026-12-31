@@ -3,30 +3,26 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.530</title>
-      <pubDate>Wed, 30 Dec 2026 18:18:23 +0800</pubDate>
-      <sparkle:version>202612301750</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.530</sparkle:shortVersionString>
+      <title>0.2.4.532</title>
+      <pubDate>Thu, 31 Dec 2026 09:40:04 +0800</pubDate>
+      <sparkle:version>202612310104</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.532</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;紫块的开始、结束时间让买卖按钮盖住，或者贴着图右边只露出半截的，读得到的多了，读到就写进总表。原来有一部分读对了又丢掉。图上那半截标签还是半截。&lt;/li&gt;
-&lt;li&gt;彩带只画出右边一截的图，不再当好图：会多等一会儿，还不行就重截，截完也写明没画完。&lt;/li&gt;
-&lt;li&gt;黑、绿、紫红、橙、蓝那些长彩带还没画出来的图，不再当好图：每层每种颜色分开看，跟刚截过的相近时间比，少了哪一条就等，补上了马上截。换成繁体、英文界面也认得出。&lt;/li&gt;
-&lt;li&gt;每一页截的头一张没得比，会多等一秒多，等彩带停下来再截；后面的图画齐了，发现头一两张截早了，那张不再算好图，这一页截完自动重截：好了换掉原来那张，总表也跟着改；没补成的写明没画完，不进总表。自动截图也一样等。&lt;/li&gt;
-&lt;li&gt;有的时间本来就比别的时间少一条彩带：30 分以内最多等 3 秒，再大的等一秒多，照截。跟同一个时间以前截的比还少，才算没画完，写明，翻页前重截一次。你自己去掉彩带、换了指标的，重截一样就不再等。&lt;/li&gt;
-&lt;li&gt;日线不跟别的时间比，彩带停稳了就截。&lt;/li&gt;
-&lt;li&gt;别的软件弹出「意外退出」、系统弹出授权框时，快捷条不再沉到 TradingView 后面：压着那个框就自己挪开，框关了回原处，「停止」一直按得到。&lt;/li&gt;
-&lt;li&gt;自动截图时，鼠标会停到 TradingView 的空白处，黑底的提示条不再拍进图里。截完放回原来的地方。你在动鼠标的时候不跟你抢。&lt;/li&gt;
-&lt;li&gt;截完写清楚：好的几张、没画完的几张（哪个产品哪个时间）、时间没认出的几张。&lt;/li&gt;
-&lt;li&gt;没画完的图，这一页截完会自动重截一次，截好了换掉原来那张，不多出一份。点了「停止」就不重截。&lt;/li&gt;
-&lt;li&gt;截完的结果条一直留着，等你点关掉，或者开始下一遍才收。&lt;/li&gt;
-&lt;li&gt;截的时候看得到第几张、共几张、平均几秒一张。&lt;/li&gt;
-&lt;li&gt;「选项」最底下加了「重启 vb截屏」「退出 vb截屏」。正在自动截图时点，会先停好、把手上那张存完再走；重启后还是快捷条。&lt;/li&gt;
-&lt;li&gt;正在截图、或还有图没写完的时候退出软件，会先存完再退。这时候关机或重新启动电脑，会被它挡一下：等它存完自己退了，再关一次机就行。盘没反应的，会问你再等等还是仍要退出。&lt;/li&gt;
+&lt;li&gt;1 分钟图明明画齐了，不再说「长彩带没画齐」、不再叫你再截一次，那张的时间照常写进总表。1 分的图装不下大周期那么长的时间，本来就会少几种颜色。真没画齐的照旧拦住、重截。&lt;/li&gt;
+&lt;li&gt;TradingView 左下角的「快訊」提醒框盖住图，也认得出了：最多等 3 秒，不走就照存，截完写明哪张、第几层被盖住。原来一句没提。&lt;/li&gt;
+&lt;li&gt;刚点开始、一张还没截的头几秒又点了「停止」，条上会说一句「正在准备，截到第一张再点就停」。原来不停也不说。&lt;/li&gt;
+&lt;li&gt;右下角的钟被画线工具条盖住时，十字线读对的时间不再丢掉：用同一层看得清的标签对出是哪个时区，再写进总表。对不出来的照旧空着，不猜。&lt;/li&gt;
+&lt;li&gt;同一层两条结束线挨得很近的，各认各的标签。原来会把这一整层认对的时间也一起丢掉。后一条没有自己的标签、又读不出来的，照旧待核对。&lt;/li&gt;
+&lt;li&gt;TradingView 自己弹的提示条、促销框盖住图时，最多等 3 秒；不走就照存，截完写明哪张、第几层被盖住。不会替你点掉它，请你自己关。同一遍只等一回。&lt;/li&gt;
+&lt;li&gt;截完写的「时间没认出几张」，跟下面列的一张对一张。时间都写进总表的，不再说没认出。&lt;/li&gt;
+&lt;li&gt;没认出的写明是哪一层、左起第几块、哪一头。&lt;/li&gt;
+&lt;li&gt;没有紫块的图重截以后还是没有紫块，照旧不存，不再叫你再截一次。&lt;/li&gt;
+&lt;li&gt;点「重启」「退出」停下来的，不再写成「点了停止」。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.530/vbshot-internal_v0.2.4.530.dmg" sparkle:edSignature="5PTv01MOccDpATumwUK85KSHVBMXVOTTzXeVfDx0ssC2TBxyyU5TjTtXqwiyZlaIojp/zr4CsSVBselxsSONBQ==" length="12899452" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.532/vbshot-internal_v0.2.4.532.dmg" sparkle:edSignature="C32NPKdVCX2Av0rlUJTeco4i0qY/VNbFY9GrbGPSTL7n0nWMLkVryxpCfQJFvTeoo+C/Sz8A+GQDHZf30jv6BA==" length="12948664" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
