@@ -3,19 +3,20 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.542</title>
-      <pubDate>Sat, 02 Jan 2027 10:20:09 +0800</pubDate>
-      <sparkle:version>202701021011</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.542</sparkle:shortVersionString>
+      <title>0.2.4.543</title>
+      <pubDate>Sat, 02 Jan 2027 12:16:29 +0800</pubDate>
+      <sparkle:version>202701021204</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.543</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;快捷条上看得到现在是哪一版，在第一排「截屏」的右边；条拉窄了就挪到右上角。&lt;/li&gt;
-&lt;li&gt;「TV 存到」写明存在哪里：本地的前面写「本地」，移动硬盘写盘的名字，别的电脑共享来的还写是哪台电脑。地方不够只省中间几层，盘名和最后的文件夹都留着。&lt;/li&gt;
-&lt;li&gt;「保存到」在移动硬盘上时，地方不够也不会再把盘名省掉。&lt;/li&gt;
+&lt;li&gt;修好：录单屏、翻页截图截了两三张就自己停掉。翻页时产品名晚一点才出来，软件误以为是有人换了产品；现在等它出来，这页重截，接着往下截。&lt;/li&gt;
+&lt;li&gt;修好：「TV 存到」的菜单只剩一条。「新增文件夹…」、自己加过的文件夹、普通保存文件夹都放回来了，跟 USTV 的那几条列在一起。&lt;/li&gt;
+&lt;li&gt;自己选了别的文件夹就一直存那里，不会被换走；点「USTV 正在用」的那条，就回去跟着 USTV。&lt;/li&gt;
+&lt;li&gt;弹出来选文件夹的菜单，一个文件夹只占一行，不再拆成名字、路径两行。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.542/vbshot-internal_v0.2.4.542.dmg" sparkle:edSignature="AEvUh+3Yu6B4rMMQNt2VH7WJEO01yxm4GawGk9zATATLtRX2HZmJ0BQJWuN8bRfN8fLYrWU5PSxuFkVtI/IwDQ==" length="13553182" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.543/vbshot-internal_v0.2.4.543.dmg" sparkle:edSignature="kIobgNsAeufh9AGkV0ZXRgXP1CAG+0wG010+j2wAafcje6w0gPVrsjvtyFXN+j6OqZ0U6Rg+UTompilhXHFxAw==" length="13566280" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
