@@ -3,23 +3,38 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.534</title>
-      <pubDate>Thu, 31 Dec 2026 12:06:19 +0800</pubDate>
-      <sparkle:version>202612311138</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.534</sparkle:shortVersionString>
+      <title>0.2.4.541</title>
+      <pubDate>Sat, 02 Jan 2027 08:18:42 +0800</pubDate>
+      <sparkle:version>202701020805</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.541</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;紫竹的结束线跑到左上角「卖出」「买入」两颗钮的中间或后面，标签被钮盖住一半，现在多数认得出，时间照常写进总表。标签盖得太多、读不准的还是不写，空着让你核对。&lt;/li&gt;
-&lt;li&gt;结束时间明明露全了，因为和黑均线连在一起就没记的，现在会记上。&lt;/li&gt;
-&lt;li&gt;截图那一秒快捷条会透明一下，这时点「停止」就是停止，不会再点到底下 TradingView 的买卖钮上。&lt;/li&gt;
-&lt;li&gt;「只看」打开后整颗变橘黄底白字，关着是普通颜色，一眼看得出开没开。&lt;/li&gt;
-&lt;li&gt;「M1-20」后面多一个「D」，勾上只截日线，别的两个勾自己去掉。换不到日线的那页不存图，截完写明。&lt;/li&gt;
-&lt;li&gt;「速度」「补到」点开的单子字大了、行也高了，好点。&lt;/li&gt;
-&lt;li&gt;「截哪几页」点开，页码直接铺着，点一页就只截那页，再点另一页就是中间全截，不用先点「指定」再一下一下加。&lt;/li&gt;
+&lt;li&gt;内存降下来了：截完一张、标注关掉、自动截图一张接一张时，用过的大图马上还给电脑；软件一打开也少占一截。&lt;/li&gt;
+&lt;li&gt;「能耗」页最上面多了「性能」：内存、CPU、GPU、卡没卡一眼看到，有曲线、有日记，留一个月。超了线会弹出来提醒，只提醒，不动别的软件。&lt;/li&gt;
+&lt;li&gt;快捷条多了连成一条的三颗钮：「紧」「中」「松」，跟看图软件右上角那三颗一样。点一下，TradingView 眼前那页八层图一起变，右边最新的那一刻不动。「松」把图放宽，标签不挤在一起；「紧」缩到最窄，一眼看得最长；「中」回到你原来的宽窄，可能差一点点。只动看的宽窄，指标、周期都不碰。&lt;/li&gt;
+&lt;li&gt;最上面一两层底下的时间换得快，不好量，会多试几下，慢几秒。真量不准就写明是第几层，图没退回不会说退回了；还不行，先点「紧」再点「中」。&lt;/li&gt;
+&lt;li&gt;做的时候那颗钮变成「停止」，点了就停下、退回去。正在截图、倒补、自动截图开着时这三颗是灰的，鼠标停上去写着为什么。&lt;/li&gt;
+&lt;li&gt;眼前不是八层图就不动，会说一句。&lt;/li&gt;
+&lt;li&gt;升级只要点一次「安装更新」，下好就自己装好、重开，不用再点第二下。正在截图、有没存完的，照旧先存好再装。&lt;/li&gt;
+&lt;li&gt;快捷条上的「升级到 v…」有时不出来，修好了。&lt;/li&gt;
+&lt;li&gt;时间标签漏认的又少了几种：标签边上被黑线压住的、旁边结束线颜色很淡的，露全了就照常写。&lt;/li&gt;
+&lt;li&gt;时间标签让图上浮着的小钮压住字的，不再照半截字去猜，空着让你核对；没认出来的写明是第几层。&lt;/li&gt;
+&lt;li&gt;认时间的功能坏掉的时候，会说清是不是硬盘快满了、该怎么办，并在后台接着试。&lt;/li&gt;
+&lt;li&gt;自动截图时按住「停止」，跨过一遍才松手，也一样停。&lt;/li&gt;
+&lt;li&gt;买卖钮压住标签、旁边又紧挨着另一块紫竹时，结束时间的线不会再认到隔壁那块去。&lt;/li&gt;
+&lt;li&gt;两张图中间你换了周期，软件看得出来，马上停，不再把周期按走。&lt;/li&gt;
+&lt;li&gt;倒补时因为弹框停下的，照实写「弹了框」，不再写「存不进」。&lt;/li&gt;
+&lt;li&gt;TradingView 断线重连时，认「连接」钮更小心，不会碰交易面板那颗。&lt;/li&gt;
+&lt;li&gt;倒补途中偶尔闪退，修好了。&lt;/li&gt;
+&lt;li&gt;倒补停下或走完，哪一层没回到最新会再跳一次；还没量准就写明是第几层，不再说「已回到原处」。&lt;/li&gt;
+&lt;li&gt;看图里画了，点完「存回」马上换到别的图：万一没存成，画的还在，条上能再点「存回」。&lt;/li&gt;
+&lt;li&gt;「存一份到桌面」时窗口不再卡几秒；说了没存，桌面上就不会过一会儿又冒出一张。&lt;/li&gt;
+&lt;li&gt;截图记录攒多了也不拖慢，闲着时更省电。&lt;/li&gt;
+&lt;li&gt;当主机的电脑：配对号老输错，会先歇十分钟不让再试；钥匙串一时读不出，不再悄悄换一个新号。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.534/vbshot-internal_v0.2.4.534.dmg" sparkle:edSignature="IEBCiBXkUTpKy5A5yYTv/FonFq2pQUv4G+7mBRf7fLIc+UsYIP39xXOrQ8yUa82XqYVCYCSvFSDtzSex7CqxBw==" length="12982616" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.541/vbshot-internal_v0.2.4.541.dmg" sparkle:edSignature="/46QPc5Bl+dnWjQ0R1+X17NycxlnrEybvNbWYsSvmKcsTlculreXVOkWmpfoMBqT6MRM/MiN9Bi5AwNAKoMeDg==" length="13539269" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
