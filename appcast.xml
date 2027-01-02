@@ -3,19 +3,19 @@
   <channel>
     <title>vb截屏内部版</title>
     <item>
-      <title>0.2.4.544</title>
-      <pubDate>Sat, 02 Jan 2027 13:57:51 +0800</pubDate>
-      <sparkle:version>202701021340</sparkle:version>
-      <sparkle:shortVersionString>0.2.4.544</sparkle:shortVersionString>
+      <title>0.2.4.545</title>
+      <pubDate>Sat, 02 Jan 2027 19:54:13 +0800</pubDate>
+      <sparkle:version>202701021945</sparkle:version>
+      <sparkle:shortVersionString>0.2.4.545</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description>&lt;h3&gt;升级&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;闲着时少占内存：去掉了软件里一直藏着开的网页，连带它那三个网页进程。快捷条、完整窗口的按钮和原来一样用。&lt;/li&gt;
-&lt;li&gt;修好：升级或重启后直接回到快捷条的，那一次运行不查新版，也不记性能。现在一回来就开始查、开始记。&lt;/li&gt;
-&lt;li&gt;选文件夹的菜单里，桌面、下载、移动硬盘最外层的名字不再写两遍。&lt;/li&gt;
+&lt;li&gt;快捷条重新做了一遍，闲着占的内存从 40 MB 左右降到 25 MB 左右。按钮、字、颜色、位置都和原来一样。&lt;/li&gt;
+&lt;li&gt;升级后头一次打开，不再冲到近 90 MB。&lt;/li&gt;
+&lt;li&gt;「升级」「权限没开全」、正在截的「停止」，现在一直是原来定的颜色；以前软件不在最前面时会变灰。&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.544/vbshot-internal_v0.2.4.544.dmg" sparkle:edSignature="tm82YunGn3ASfH7mkIqfOpjqYkBdvWqiT+rcvFJQHAdysKWYmsFYpBN2p3jaGui0enSPw4rAkiBVMpnPK9cwDA==" length="13537991" type="application/octet-stream" />
+      <enclosure url="https://github.com/Vangu9981/vbshot-dist/releases/download/v0.2.4.545/vbshot-internal_v0.2.4.545.dmg" sparkle:edSignature="nlbeIM6I+yIZG9+uIO8lRBu7Bc/BqEyhUaMgecIH8L/oKDONlYrxPXvmlCnnirEW8Tfn+QnzfqOYzxIGQkiIBw==" length="13608414" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
